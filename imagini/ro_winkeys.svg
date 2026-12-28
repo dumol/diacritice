@@ -420,7 +420,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="265" y="132"><title>Key &lt;AE01&gt;, level Base: “1” U+0031 DIGIT ONE</title>1</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="265" y="57"><title>Key &lt;AE01&gt;, level Shift: “!” U+0021 EXCLAMATION MARK</title>!</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="335" y="132"><title>Key &lt;AE01&gt;, level Level3: “~” U+007E TILDE</title>~</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="335" y="57"><title>Key &lt;AE01&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="335" y="57"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="253" y="132"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="253" y="57"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="300" y="132"/>
@@ -436,7 +436,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="455" y="132"><title>Key &lt;AE02&gt;, level Base: “2” U+0032 DIGIT TWO</title>2</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="455" y="57"><title>Key &lt;AE02&gt;, level Shift: “"” U+0022 QUOTATION MARK</title>"</text>
           <text data-levels="4" data-slot="3" class="key label cap dead-key" x="525" y="132"><title>Key &lt;AE02&gt;, level Level3: keysym dead_caron</title>◌̌</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="525" y="57"><title>Key &lt;AE02&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="525" y="57"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="443" y="132"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="443" y="57"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="490" y="132"/>
@@ -452,7 +452,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="645" y="132"><title>Key &lt;AE03&gt;, level Base: “3” U+0033 DIGIT THREE</title>3</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="645" y="57"><title>Key &lt;AE03&gt;, level Shift: “#” U+0023 NUMBER SIGN</title>#</text>
           <text data-levels="4" data-slot="3" class="key label cap dead-key" x="715" y="132"><title>Key &lt;AE03&gt;, level Level3: keysym dead_circumflex</title>◌̂</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="715" y="57"><title>Key &lt;AE03&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="715" y="57"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="633" y="132"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="633" y="57"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="680" y="132"/>
@@ -468,7 +468,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="835" y="132"><title>Key &lt;AE04&gt;, level Base: “4” U+0034 DIGIT FOUR</title>4</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="835" y="57"><title>Key &lt;AE04&gt;, level Shift: “¤” U+00A4 CURRENCY SIGN</title>¤</text>
           <text data-levels="4" data-slot="3" class="key label cap dead-key" x="905" y="132"><title>Key &lt;AE04&gt;, level Level3: keysym dead_breve</title>◌̆</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="905" y="57"><title>Key &lt;AE04&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="905" y="57"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="823" y="132"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="823" y="57"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="870" y="132"/>
@@ -484,7 +484,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="1025" y="132"><title>Key &lt;AE05&gt;, level Base: “5” U+0035 DIGIT FIVE</title>5</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="1025" y="57"><title>Key &lt;AE05&gt;, level Shift: “%” U+0025 PERCENT SIGN</title>%</text>
           <text data-levels="4" data-slot="3" class="key label cap dead-key" x="1095" y="132"><title>Key &lt;AE05&gt;, level Level3: keysym dead_abovering</title>◌̊</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="1095" y="57"><title>Key &lt;AE05&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1095" y="57"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="1013" y="132"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="1013" y="57"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="1060" y="132"/>
@@ -500,7 +500,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="1215" y="132"><title>Key &lt;AE06&gt;, level Base: “6” U+0036 DIGIT SIX</title>6</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="1215" y="57"><title>Key &lt;AE06&gt;, level Shift: “&amp;” U+0026 AMPERSAND</title>&amp;</text>
           <text data-levels="4" data-slot="3" class="key label cap dead-key" x="1285" y="132"><title>Key &lt;AE06&gt;, level Level3: keysym dead_ogonek</title>◌̨</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="1285" y="57"><title>Key &lt;AE06&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1285" y="57"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="1203" y="132"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="1203" y="57"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="1250" y="132"/>
@@ -516,7 +516,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="1405" y="132"><title>Key &lt;AE07&gt;, level Base: “7” U+0037 DIGIT SEVEN</title>7</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="1405" y="57"><title>Key &lt;AE07&gt;, level Shift: “/” U+002F SOLIDUS</title>/</text>
           <text data-levels="4" data-slot="3" class="key label cap dead-key" x="1475" y="132"><title>Key &lt;AE07&gt;, level Level3: keysym dead_grave</title>◌̀</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="1475" y="57"><title>Key &lt;AE07&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1475" y="57"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="1393" y="132"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="1393" y="57"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="1440" y="132"/>
@@ -532,7 +532,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="1595" y="132"><title>Key &lt;AE08&gt;, level Base: “8” U+0038 DIGIT EIGHT</title>8</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="1595" y="57"><title>Key &lt;AE08&gt;, level Shift: “(” U+0028 LEFT PARENTHESIS</title>(</text>
           <text data-levels="4" data-slot="3" class="key label cap dead-key" x="1665" y="132"><title>Key &lt;AE08&gt;, level Level3: keysym dead_abovedot</title>◌̇</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="1665" y="57"><title>Key &lt;AE08&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1665" y="57"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="1583" y="132"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="1583" y="57"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="1630" y="132"/>
@@ -548,7 +548,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="1785" y="132"><title>Key &lt;AE09&gt;, level Base: “9” U+0039 DIGIT NINE</title>9</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="1785" y="57"><title>Key &lt;AE09&gt;, level Shift: “)” U+0029 RIGHT PARENTHESIS</title>)</text>
           <text data-levels="4" data-slot="3" class="key label cap dead-key" x="1855" y="132"><title>Key &lt;AE09&gt;, level Level3: keysym dead_acute</title>◌́</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="1855" y="57"><title>Key &lt;AE09&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1855" y="57"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="1773" y="132"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="1773" y="57"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="1820" y="132"/>
@@ -564,7 +564,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="1975" y="132"><title>Key &lt;AE10&gt;, level Base: “0” U+0030 DIGIT ZERO</title>0</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="1975" y="57"><title>Key &lt;AE10&gt;, level Shift: “=” U+003D EQUALS SIGN</title>=</text>
           <text data-levels="4" data-slot="3" class="key label cap dead-key" x="2045" y="132"><title>Key &lt;AE10&gt;, level Level3: keysym dead_doubleacute</title>◌̋</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="2045" y="57"><title>Key &lt;AE10&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2045" y="57"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="1963" y="132"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="1963" y="57"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="2010" y="132"/>
@@ -580,7 +580,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="2165" y="132"><title>Key &lt;AE11&gt;, level Base: “+” U+002B PLUS SIGN</title>+</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="2165" y="57"><title>Key &lt;AE11&gt;, level Shift: “?” U+003F QUESTION MARK</title>?</text>
           <text data-levels="4" data-slot="3" class="key label cap dead-key" x="2235" y="132"><title>Key &lt;AE11&gt;, level Level3: keysym dead_diaeresis</title>◌̈</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="2235" y="57"><title>Key &lt;AE11&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2235" y="57"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="2153" y="132"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="2153" y="57"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="2200" y="132"/>
@@ -596,7 +596,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="2355" y="132"><title>Key &lt;AE12&gt;, level Base: “'” U+0027 APOSTROPHE</title>'</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="2355" y="57"><title>Key &lt;AE12&gt;, level Shift: “*” U+002A ASTERISK</title>*</text>
           <text data-levels="4" data-slot="3" class="key label cap dead-key" x="2425" y="132"><title>Key &lt;AE12&gt;, level Level3: keysym dead_cedilla</title>◌̧</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="2425" y="57"><title>Key &lt;AE12&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2425" y="57"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="2343" y="132"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="2343" y="57"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="2390" y="132"/>
@@ -646,7 +646,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="365" y="322"><title>Key &lt;AD01&gt;, level Base: “q” U+0071 LATIN SMALL LETTER Q</title>q</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="365" y="247"><title>Key &lt;AD01&gt;, level Shift: “Q” U+0051 LATIN CAPITAL LETTER Q</title>Q</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="435" y="322"><title>Key &lt;AD01&gt;, level Level3: “\” U+005C REVERSE SOLIDUS</title>\</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="435" y="247"><title>Key &lt;AD01&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="435" y="247"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="353" y="322"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="353" y="247"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="400" y="322"/>
@@ -662,7 +662,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="555" y="322"><title>Key &lt;AD02&gt;, level Base: “w” U+0077 LATIN SMALL LETTER W</title>w</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="555" y="247"><title>Key &lt;AD02&gt;, level Shift: “W” U+0057 LATIN CAPITAL LETTER W</title>W</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="625" y="322"><title>Key &lt;AD02&gt;, level Level3: “|” U+007C VERTICAL LINE</title>|</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="625" y="247"><title>Key &lt;AD02&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="625" y="247"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="543" y="322"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="543" y="247"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="590" y="322"/>
@@ -678,7 +678,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="745" y="322"><title>Key &lt;AD03&gt;, level Base: “e” U+0065 LATIN SMALL LETTER E</title>e</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="745" y="247"><title>Key &lt;AD03&gt;, level Shift: “E” U+0045 LATIN CAPITAL LETTER E</title>E</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="815" y="322"><title>Key &lt;AD03&gt;, level Level3: “€” U+20AC EURO SIGN</title>€</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="815" y="247"><title>Key &lt;AD03&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="815" y="247"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="733" y="322"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="733" y="247"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="780" y="322"/>
@@ -806,7 +806,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="2265" y="322"><title>Key &lt;AD11&gt;, level Base: “ă” U+0103 LATIN SMALL LETTER A WITH BREVE</title>ă</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="2265" y="247"><title>Key &lt;AD11&gt;, level Shift: “Ă” U+0102 LATIN CAPITAL LETTER A WITH BREVE</title>Ă</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="2335" y="322"><title>Key &lt;AD11&gt;, level Level3: “÷” U+00F7 DIVISION SIGN</title>÷</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="2335" y="247"><title>Key &lt;AD11&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2335" y="247"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="2253" y="322"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="2253" y="247"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="2300" y="322"/>
@@ -822,7 +822,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="2455" y="322"><title>Key &lt;AD12&gt;, level Base: “î” U+00EE LATIN SMALL LETTER I WITH CIRCUMFLEX</title>î</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="2455" y="247"><title>Key &lt;AD12&gt;, level Shift: “Î” U+00CE LATIN CAPITAL LETTER I WITH CIRCUMFLEX</title>Î</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="2525" y="322"><title>Key &lt;AD12&gt;, level Level3: “×” U+00D7 MULTIPLICATION SIGN</title>×</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="2525" y="247"><title>Key &lt;AD12&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2525" y="247"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="2443" y="322"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="2443" y="247"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="2490" y="322"/>
@@ -888,7 +888,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="605" y="512"><title>Key &lt;AC02&gt;, level Base: “s” U+0073 LATIN SMALL LETTER S</title>s</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="605" y="437"><title>Key &lt;AC02&gt;, level Shift: “S” U+0053 LATIN CAPITAL LETTER S</title>S</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="675" y="512"><title>Key &lt;AC02&gt;, level Level3: “đ” U+0111 LATIN SMALL LETTER D WITH STROKE</title>đ</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="675" y="437"><title>Key &lt;AC02&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="675" y="437"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="593" y="512"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="593" y="437"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="640" y="512"/>
@@ -904,7 +904,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="795" y="512"><title>Key &lt;AC03&gt;, level Base: “d” U+0064 LATIN SMALL LETTER D</title>d</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="795" y="437"><title>Key &lt;AC03&gt;, level Shift: “D” U+0044 LATIN CAPITAL LETTER D</title>D</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="865" y="512"><title>Key &lt;AC03&gt;, level Level3: “Đ” U+0110 LATIN CAPITAL LETTER D WITH STROKE</title>Đ</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="865" y="437"><title>Key &lt;AC03&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="865" y="437"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="783" y="512"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="783" y="437"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="830" y="512"/>
@@ -984,7 +984,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="1745" y="512"><title>Key &lt;AC08&gt;, level Base: “k” U+006B LATIN SMALL LETTER K</title>k</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="1745" y="437"><title>Key &lt;AC08&gt;, level Shift: “K” U+004B LATIN CAPITAL LETTER K</title>K</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="1815" y="512"><title>Key &lt;AC08&gt;, level Level3: “ł” U+0142 LATIN SMALL LETTER L WITH STROKE</title>ł</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="1815" y="437"><title>Key &lt;AC08&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1815" y="437"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="1733" y="512"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="1733" y="437"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="1780" y="512"/>
@@ -1000,7 +1000,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="1935" y="512"><title>Key &lt;AC09&gt;, level Base: “l” U+006C LATIN SMALL LETTER L</title>l</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="1935" y="437"><title>Key &lt;AC09&gt;, level Shift: “L” U+004C LATIN CAPITAL LETTER L</title>L</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="2005" y="512"><title>Key &lt;AC09&gt;, level Level3: “Ł” U+0141 LATIN CAPITAL LETTER L WITH STROKE</title>Ł</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="2005" y="437"><title>Key &lt;AC09&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2005" y="437"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="1923" y="512"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="1923" y="437"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="1970" y="512"/>
@@ -1016,7 +1016,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="2125" y="512"><title>Key &lt;AC10&gt;, level Base: “ș” U+0219 LATIN SMALL LETTER S WITH COMMA BELOW</title>ș</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="2125" y="437"><title>Key &lt;AC10&gt;, level Shift: “Ș” U+0218 LATIN CAPITAL LETTER S WITH COMMA BELOW</title>Ș</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="2195" y="512"><title>Key &lt;AC10&gt;, level Level3: “$” U+0024 DOLLAR SIGN</title>$</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="2195" y="437"><title>Key &lt;AC10&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2195" y="437"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="2113" y="512"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="2113" y="437"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="2160" y="512"/>
@@ -1032,7 +1032,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="2315" y="512"><title>Key &lt;AC11&gt;, level Base: “ț” U+021B LATIN SMALL LETTER T WITH COMMA BELOW</title>ț</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="2315" y="437"><title>Key &lt;AC11&gt;, level Shift: “Ț” U+021A LATIN CAPITAL LETTER T WITH COMMA BELOW</title>Ț</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="2385" y="512"><title>Key &lt;AC11&gt;, level Level3: “ß” U+00DF LATIN SMALL LETTER SHARP S</title>ß</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="2385" y="437"><title>Key &lt;AC11&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2385" y="437"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="2303" y="512"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="2303" y="437"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="2350" y="512"/>
@@ -1146,7 +1146,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="1075" y="702"><title>Key &lt;AB04&gt;, level Base: “v” U+0076 LATIN SMALL LETTER V</title>v</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="1075" y="627"><title>Key &lt;AB04&gt;, level Shift: “V” U+0056 LATIN CAPITAL LETTER V</title>V</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="1145" y="702"><title>Key &lt;AB04&gt;, level Level3: “@” U+0040 COMMERCIAL AT</title>@</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="1145" y="627"><title>Key &lt;AB04&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1145" y="627"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="1063" y="702"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="1063" y="627"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="1110" y="702"/>
@@ -1162,7 +1162,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="1265" y="702"><title>Key &lt;AB05&gt;, level Base: “b” U+0062 LATIN SMALL LETTER B</title>b</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="1265" y="627"><title>Key &lt;AB05&gt;, level Shift: “B” U+0042 LATIN CAPITAL LETTER B</title>B</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="1335" y="702"><title>Key &lt;AB05&gt;, level Level3: “{” U+007B LEFT CURLY BRACKET</title>{</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="1335" y="627"><title>Key &lt;AB05&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1335" y="627"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="1253" y="702"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="1253" y="627"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="1300" y="702"/>
@@ -1178,7 +1178,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="1455" y="702"><title>Key &lt;AB06&gt;, level Base: “n” U+006E LATIN SMALL LETTER N</title>n</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="1455" y="627"><title>Key &lt;AB06&gt;, level Shift: “N” U+004E LATIN CAPITAL LETTER N</title>N</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="1525" y="702"><title>Key &lt;AB06&gt;, level Level3: “}” U+007D RIGHT CURLY BRACKET</title>}</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="1525" y="627"><title>Key &lt;AB06&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1525" y="627"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="1443" y="702"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="1443" y="627"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="1490" y="702"/>
@@ -1194,7 +1194,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="1645" y="702"><title>Key &lt;AB07&gt;, level Base: “m” U+006D LATIN SMALL LETTER M</title>m</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="1645" y="627"><title>Key &lt;AB07&gt;, level Shift: “M” U+004D LATIN CAPITAL LETTER M</title>M</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="1715" y="702"><title>Key &lt;AB07&gt;, level Level3: “§” U+00A7 SECTION SIGN</title>§</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="1715" y="627"><title>Key &lt;AB07&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1715" y="627"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="1633" y="702"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="1633" y="627"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="1680" y="702"/>
@@ -1210,7 +1210,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="1835" y="702"><title>Key &lt;AB08&gt;, level Base: “,” U+002C COMMA</title>,</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="1835" y="627"><title>Key &lt;AB08&gt;, level Shift: “;” U+003B SEMICOLON</title>;</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="1905" y="702"><title>Key &lt;AB08&gt;, level Level3: “&lt;” U+003C LESS-THAN SIGN</title>&lt;</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="1905" y="627"><title>Key &lt;AB08&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1905" y="627"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="1823" y="702"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="1823" y="627"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="1870" y="702"/>
@@ -1226,7 +1226,7 @@
           <text data-levels="4" data-slot="1" class="key label cap" x="2025" y="702"><title>Key &lt;AB09&gt;, level Base: “.” U+002E FULL STOP</title>.</text>
           <text data-levels="4" data-slot="2" class="key label cap" x="2025" y="627"><title>Key &lt;AB09&gt;, level Shift: “:” U+003A COLON</title>:</text>
           <text data-levels="4" data-slot="3" class="key label cap" x="2095" y="702"><title>Key &lt;AB09&gt;, level Level3: “&gt;” U+003E GREATER-THAN SIGN</title>&gt;</text>
-          <text data-levels="4" data-slot="4" class="key label cap" x="2095" y="627"><title>Key &lt;AB09&gt;, level Shift + Level3: (nothing)</title>▧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2095" y="627"/>
           <text data-levels="6" data-slot="1" class="key label cap" x="2013" y="702"/>
           <text data-levels="6" data-slot="2" class="key label cap" x="2013" y="627"/>
           <text data-levels="6" data-slot="3" class="key label cap" x="2060" y="702"/>
