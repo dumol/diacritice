@@ -71,6 +71,9 @@ pre {
 #content {margin-left: 18%; margin-right: 22%;}
 #more-content {margin-left: 18%; margin-right: 2%;}
 #more-content img {float: right; padding-left: 4px;}
+#more-content .aranjament {float: right; clear: right; width: 592px; max-width: 60%; margin: 0 0 8px 8px; font-size: 80%; text-align: center;}
+#more-content .aranjament img {float: none; display: block; width: 100%; height: auto; padding: 0 0 4px 0;}
+#more-content h2 {clear: right;}
 
 #footer {clear: both; padding: 2px; padding-right: 5px;}
 h5 {margin: 0;}

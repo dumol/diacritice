@@ -1,0 +1,1858 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" version="1.1" width="2857" height="946" viewBox="207.5 616.5 2857 946" preserveAspectRatio="xMinYMin">"
+  <style>
+    <![CDATA[
+    :root {
+      font-size: 49px;
+      --color-000: black;
+      --color-001: white;
+      --color-002: #cccccc; /* grey20 */
+      --color-003: #e5e5e5; /* grey10 */
+      --color-004: #00ff00; /* green */
+      --color-005: #004c00; /* green30 */
+      --label-color: var(--color-000);
+      --base-color: var(--color-001);
+      --dead-key-color: #36c;
+    }
+    .color-000 {
+      --color: var(--color-000);
+    }
+    .color-001 {
+      --color: var(--color-001);
+    }
+    .color-002 {
+      --color: var(--color-002);
+    }
+    .color-003 {
+      --color: var(--color-003);
+    }
+    .color-004 {
+      --color: var(--color-004);
+    }
+    .color-005 {
+      --color: var(--color-005);
+    }
+    rect {
+      fill: var(--color, var(--base-color));
+      stroke: black;
+      stroke-width: 1pt;
+    }
+    path {
+      fill: var(--color, var(--base-color));
+      stroke: black;
+      stroke-width: 1pt;
+    }
+    .debug {
+      fill: none;
+      stroke: red;
+    }
+    text {
+      fill: var(--color, var(--label-color));
+    }
+    text.label.cap {
+      text-anchor: middle;
+      text-align: center;
+      dominant-baseline: middle;
+    }
+    text.label.cap.dead-key {
+      fill: var(--dead-key-color);
+      font-weight: bold;
+    }
+    text.label.cap.system {
+    }
+    ]]>
+  </style>
+  <defs>
+    <g id="shape-NORM" data-shape-top-x1="20" data-shape-top-y1="10" data-shape-top-x2="160" data-shape-top-y2="160" class="shape">
+      <rect data-outline="1" class="outline" width="180" height="180" rx="10"/>
+    </g>
+    <g id="shape-BKSP" data-shape-top-x1="20" data-shape-top-y1="10" data-shape-top-x2="360" data-shape-top-y2="160" class="shape">
+      <rect data-outline="1" class="outline" width="380" height="180" rx="10"/>
+    </g>
+    <g id="shape-TABK" data-shape-top-x1="20" data-shape-top-y1="10" data-shape-top-x2="260" data-shape-top-y2="160" class="shape">
+      <rect data-outline="1" class="outline" width="280" height="180" rx="10"/>
+    </g>
+    <g id="shape-BKSL" data-shape-top-x1="20" data-shape-top-y1="10" data-shape-top-x2="260" data-shape-top-y2="160" class="shape">
+      <rect data-outline="1" class="outline" width="280" height="180" rx="10"/>
+    </g>
+    <g id="shape-RTRN" data-shape-top-x1="50" data-shape-top-y1="0" data-shape-top-x2="280" data-shape-top-y2="370" class="shape">
+      <path d="M 0 10 A 10 10 0 0 1 10 0 L 270 0 A 10 10 0 0 1 280 10 L 280 360 A 10 10 0 0 1 270 370 L 60 370 A 10 10 0 0 1 50 360 L 50 190 A 10 10 0 0 0 40 180 L 10 180 A 10 10 0 0 1 0 170 Z"/>
+    </g>
+    <g id="shape-CAPS" data-shape-top-x1="20" data-shape-top-y1="10" data-shape-top-x2="310" data-shape-top-y2="160" class="shape">
+      <rect data-outline="1" class="outline" width="330" height="180" rx="10"/>
+    </g>
+    <g id="shape-LFSH" data-shape-top-x1="20" data-shape-top-y1="10" data-shape-top-x2="210" data-shape-top-y2="160" class="shape">
+      <rect data-outline="1" class="outline" width="230" height="180" rx="10"/>
+    </g>
+    <g id="shape-RTSH" data-shape-top-x1="20" data-shape-top-y1="10" data-shape-top-x2="500" data-shape-top-y2="160" class="shape">
+      <rect data-outline="1" class="outline" width="520" height="180" rx="10"/>
+    </g>
+    <g id="shape-MODK" data-shape-top-x1="20" data-shape-top-y1="10" data-shape-top-x2="260" data-shape-top-y2="160" class="shape">
+      <rect data-outline="1" class="outline" width="280" height="180" rx="10"/>
+    </g>
+    <g id="shape-SMOD" data-shape-top-x1="20" data-shape-top-y1="10" data-shape-top-x2="210" data-shape-top-y2="160" class="shape">
+      <rect data-outline="1" class="outline" width="230" height="180" rx="10"/>
+    </g>
+    <g id="shape-SPCE" data-shape-top-x1="20" data-shape-top-y1="10" data-shape-top-x2="1050" data-shape-top-y2="160" class="shape">
+      <rect data-outline="1" class="outline" width="1070" height="180" rx="10"/>
+    </g>
+    <g id="shape-KP0" data-shape-top-x1="20" data-shape-top-y1="10" data-shape-top-x2="350" data-shape-top-y2="160" class="shape">
+      <rect data-outline="1" class="outline" width="370" height="180" rx="10"/>
+    </g>
+    <g id="shape-KPAD" data-shape-top-x1="20" data-shape-top-y1="10" data-shape-top-x2="160" data-shape-top-y2="350" class="shape">
+      <rect data-outline="1" class="outline" width="180" height="370" rx="10"/>
+    </g>
+    <g id="shape-LEDS" data-shape-top-x1="0" data-shape-top-y1="0" data-shape-top-x2="750" data-shape-top-y2="200" class="shape">
+      <rect data-outline="1" class="outline" width="750" height="200"/>
+    </g>
+    <g id="shape-LED" data-shape-top-x1="0" data-shape-top-y1="0" data-shape-top-x2="50" data-shape-top-y2="10" class="shape">
+      <rect data-outline="1" class="outline" width="50" height="10"/>
+    </g>
+  </defs>
+  <!-- Begin Group '2' -->
+  <g id="group-2">
+    <use data-doodad="LedPanel" class="doodad solid color-003" href="#shape-LEDS" x="3770" y="220" transform="rotate(0)"/>
+    <use data-indicator="Num Lock" class="doodad indicator color-005" href="#shape-LED" x="3820" y="370"/>
+    <use data-indicator="Caps Lock" class="doodad indicator color-005" href="#shape-LED" x="4070" y="370"/>
+    <use data-indicator="Scroll Lock" class="doodad indicator color-005" href="#shape-LED" x="4330" y="370"/>
+    <g data-doodad="NumLockLabel" class="doodad text color-000" transform="translate(3780, 250) rotate(0)">
+      <text style="font-size: 42px;">
+        <tspan x="0" dy="40"><![CDATA[ Num ]]></tspan>
+        <tspan x="0" dy="40"><![CDATA[ Lock ]]></tspan>
+      </text>
+    </g>
+    <g data-doodad="CapsLockLabel" class="doodad text color-000" transform="translate(4030, 250) rotate(0)">
+      <text style="font-size: 42px;">
+        <tspan x="0" dy="40"><![CDATA[ Caps ]]></tspan>
+        <tspan x="0" dy="40"><![CDATA[ Lock ]]></tspan>
+      </text>
+    </g>
+    <g data-doodad="ScrollLockLabel" class="doodad text color-000" transform="translate(4280, 250) rotate(0)">
+      <text style="font-size: 42px;">
+        <tspan x="0" dy="40"><![CDATA[ Scroll ]]></tspan>
+        <tspan x="0" dy="40"><![CDATA[ Lock ]]></tspan>
+      </text>
+    </g>
+    <!-- Begin Section 'Function' -->
+    <g id="section-Function-2" class="section" transform="translate(190,220) rotate(0)">
+      <g data-row="1" class="row">
+        <g data-key="ESC" class="key">
+          <use class="key color-002" href="#shape-NORM" x="20" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="110" y="95"><title>Key &lt;ESC&gt;, level Base: keysym Escape</title>⎋</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="110" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="110" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="75" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="75" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="145" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="145" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="63" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="63" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="110" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="110" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="156" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="156" y="57"/>
+        </g>
+        <g data-key="FK01" class="key">
+          <use class="key color-001" href="#shape-NORM" x="400" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="490" y="95"><title>Key &lt;FK01&gt;, level Base: keysym F1</title>F1</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="490" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="490" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="455" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="455" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="525" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="525" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="443" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="443" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="490" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="490" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="536" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="536" y="57"/>
+        </g>
+        <g data-key="FK02" class="key">
+          <use class="key color-001" href="#shape-NORM" x="590" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="680" y="95"><title>Key &lt;FK02&gt;, level Base: keysym F2</title>F2</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="680" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="680" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="645" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="645" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="715" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="715" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="633" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="633" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="680" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="680" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="726" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="726" y="57"/>
+        </g>
+        <g data-key="FK03" class="key">
+          <use class="key color-001" href="#shape-NORM" x="780" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="870" y="95"><title>Key &lt;FK03&gt;, level Base: keysym F3</title>F3</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="870" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="870" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="835" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="835" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="905" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="905" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="823" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="823" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="870" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="870" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="916" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="916" y="57"/>
+        </g>
+        <g data-key="FK04" class="key">
+          <use class="key color-001" href="#shape-NORM" x="970" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1060" y="95"><title>Key &lt;FK04&gt;, level Base: keysym F4</title>F4</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1060" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1060" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1025" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1025" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1095" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1095" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1013" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1013" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1060" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1060" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1106" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1106" y="57"/>
+        </g>
+        <g data-key="FK05" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1260" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1350" y="95"><title>Key &lt;FK05&gt;, level Base: keysym F5</title>F5</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1350" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1350" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1315" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1315" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1385" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1385" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1303" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1303" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1350" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1350" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1396" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1396" y="57"/>
+        </g>
+        <g data-key="FK06" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1450" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1540" y="95"><title>Key &lt;FK06&gt;, level Base: keysym F6</title>F6</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1540" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1540" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1505" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1505" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1575" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1575" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1493" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1493" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1540" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1540" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1586" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1586" y="57"/>
+        </g>
+        <g data-key="FK07" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1640" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1730" y="95"><title>Key &lt;FK07&gt;, level Base: keysym F7</title>F7</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1730" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1730" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1695" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1695" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1765" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1765" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1683" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1683" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1730" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1730" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1776" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1776" y="57"/>
+        </g>
+        <g data-key="FK08" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1830" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1920" y="95"><title>Key &lt;FK08&gt;, level Base: keysym F8</title>F8</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1920" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1920" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1885" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1885" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1955" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1955" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1873" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1873" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1920" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1920" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1966" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1966" y="57"/>
+        </g>
+        <g data-key="FK09" class="key">
+          <use class="key color-001" href="#shape-NORM" x="2120" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2210" y="95"><title>Key &lt;FK09&gt;, level Base: keysym F9</title>F9</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2210" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2210" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2175" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2175" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2245" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2245" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2163" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2163" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2210" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2210" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2256" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2256" y="57"/>
+        </g>
+        <g data-key="FK10" class="key">
+          <use class="key color-001" href="#shape-NORM" x="2310" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2400" y="95"><title>Key &lt;FK10&gt;, level Base: keysym F10</title>F10</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2400" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2400" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2365" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2365" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2435" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2435" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2353" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2353" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2400" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2400" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2446" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2446" y="57"/>
+        </g>
+        <g data-key="FK11" class="key">
+          <use class="key color-001" href="#shape-NORM" x="2500" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2590" y="95"><title>Key &lt;FK11&gt;, level Base: keysym F11</title>F11</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2590" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2590" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2555" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2555" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2625" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2625" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2543" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2543" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2590" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2590" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2636" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2636" y="57"/>
+        </g>
+        <g data-key="FK12" class="key">
+          <use class="key color-001" href="#shape-NORM" x="2690" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2780" y="95"><title>Key &lt;FK12&gt;, level Base: keysym F12</title>F12</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2780" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2780" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2745" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2745" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2815" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2815" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2733" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2733" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2780" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2780" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2826" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2826" y="57"/>
+        </g>
+        <g data-key="PRSC" class="key">
+          <use class="key color-001" href="#shape-NORM" x="2950" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="3040" y="95"><title>Key &lt;PRSC&gt;, level Base: keysym Print</title>Print</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="3040" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="3040" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="3005" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="3005" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="3075" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="3075" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2993" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2993" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="3040" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="3040" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="3086" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="3086" y="57"/>
+        </g>
+        <g data-key="SCLK" class="key">
+          <use class="key color-001" href="#shape-NORM" x="3140" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="3230" y="95"><title>Key &lt;SCLK&gt;, level Base: keysym Scroll_Lock</title>⇳</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="3230" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="3230" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="3195" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="3195" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="3265" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="3265" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="3183" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="3183" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="3230" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="3230" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="3276" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="3276" y="57"/>
+        </g>
+        <g data-key="PAUS" class="key">
+          <use class="key color-001" href="#shape-NORM" x="3330" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="3420" y="95"><title>Key &lt;PAUS&gt;, level Base: keysym Pause</title>Pause</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="3420" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="3420" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="3385" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="3385" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="3455" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="3455" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="3373" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="3373" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="3420" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="3420" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="3466" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="3466" y="57"/>
+        </g>
+      </g>
+      </g>
+    <!-- Begin Section 'Alpha' -->
+    <g id="section-Alpha-2" class="section" transform="translate(190,610) rotate(0)">
+      <g data-row="1" class="row">
+        <g data-key="TLDE" class="key">
+          <use class="key color-001" href="#shape-NORM" x="20" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="110" y="95"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="110" y="132"><title>Key &lt;TLDE&gt;, level Base: “`” U+0060 GRAVE ACCENT</title>`</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="110" y="57"><title>Key &lt;TLDE&gt;, level Shift: “~” U+007E TILDE</title>~</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="75" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="75" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="145" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="145" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="63" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="63" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="110" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="110" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="156" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="156" y="57"/>
+        </g>
+        <g data-key="AE01" class="key">
+          <use class="key color-001" href="#shape-NORM" x="210" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="300" y="95"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="300" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="300" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="265" y="132"><title>Key &lt;AE01&gt;, level Base: “1” U+0031 DIGIT ONE</title>1</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="265" y="57"><title>Key &lt;AE01&gt;, level Shift: “!” U+0021 EXCLAMATION MARK</title>!</text>
+          <text data-levels="4" data-slot="3" class="key label cap dead-key" x="335" y="132"><title>Key &lt;AE01&gt;, level Level3: keysym dead_tilde</title>◌̃</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="335" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="253" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="253" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="300" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="300" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="346" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="346" y="57"/>
+        </g>
+        <g data-key="AE02" class="key">
+          <use class="key color-001" href="#shape-NORM" x="400" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="490" y="95"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="490" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="490" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="455" y="132"><title>Key &lt;AE02&gt;, level Base: “2” U+0032 DIGIT TWO</title>2</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="455" y="57"><title>Key &lt;AE02&gt;, level Shift: “@” U+0040 COMMERCIAL AT</title>@</text>
+          <text data-levels="4" data-slot="3" class="key label cap dead-key" x="525" y="132"><title>Key &lt;AE02&gt;, level Level3: keysym dead_caron</title>◌̌</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="525" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="443" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="443" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="490" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="490" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="536" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="536" y="57"/>
+        </g>
+        <g data-key="AE03" class="key">
+          <use class="key color-001" href="#shape-NORM" x="590" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="680" y="95"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="680" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="680" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="645" y="132"><title>Key &lt;AE03&gt;, level Base: “3” U+0033 DIGIT THREE</title>3</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="645" y="57"><title>Key &lt;AE03&gt;, level Shift: “#” U+0023 NUMBER SIGN</title>#</text>
+          <text data-levels="4" data-slot="3" class="key label cap dead-key" x="715" y="132"><title>Key &lt;AE03&gt;, level Level3: keysym dead_circumflex</title>◌̂</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="715" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="633" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="633" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="680" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="680" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="726" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="726" y="57"/>
+        </g>
+        <g data-key="AE04" class="key">
+          <use class="key color-001" href="#shape-NORM" x="780" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="870" y="95"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="870" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="870" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="835" y="132"><title>Key &lt;AE04&gt;, level Base: “4” U+0034 DIGIT FOUR</title>4</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="835" y="57"><title>Key &lt;AE04&gt;, level Shift: “$” U+0024 DOLLAR SIGN</title>$</text>
+          <text data-levels="4" data-slot="3" class="key label cap dead-key" x="905" y="132"><title>Key &lt;AE04&gt;, level Level3: keysym dead_breve</title>◌̆</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="905" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="823" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="823" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="870" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="870" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="916" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="916" y="57"/>
+        </g>
+        <g data-key="AE05" class="key">
+          <use class="key color-001" href="#shape-NORM" x="970" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1060" y="95"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1060" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1060" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1025" y="132"><title>Key &lt;AE05&gt;, level Base: “5” U+0035 DIGIT FIVE</title>5</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1025" y="57"><title>Key &lt;AE05&gt;, level Shift: “%” U+0025 PERCENT SIGN</title>%</text>
+          <text data-levels="4" data-slot="3" class="key label cap dead-key" x="1095" y="132"><title>Key &lt;AE05&gt;, level Level3: keysym dead_abovering</title>◌̊</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1095" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1013" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1013" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1060" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1060" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1106" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1106" y="57"/>
+        </g>
+        <g data-key="AE06" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1160" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1250" y="95"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1250" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1250" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1215" y="132"><title>Key &lt;AE06&gt;, level Base: “6” U+0036 DIGIT SIX</title>6</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1215" y="57"><title>Key &lt;AE06&gt;, level Shift: “^” U+005E CIRCUMFLEX ACCENT</title>^</text>
+          <text data-levels="4" data-slot="3" class="key label cap dead-key" x="1285" y="132"><title>Key &lt;AE06&gt;, level Level3: keysym dead_ogonek</title>◌̨</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1285" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1203" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1203" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1250" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1250" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1296" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1296" y="57"/>
+        </g>
+        <g data-key="AE07" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1350" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1440" y="95"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1440" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1440" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1405" y="132"><title>Key &lt;AE07&gt;, level Base: “7” U+0037 DIGIT SEVEN</title>7</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1405" y="57"><title>Key &lt;AE07&gt;, level Shift: “&amp;” U+0026 AMPERSAND</title>&amp;</text>
+          <text data-levels="4" data-slot="3" class="key label cap dead-key" x="1475" y="132"><title>Key &lt;AE07&gt;, level Level3: keysym dead_grave</title>◌̀</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1475" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1393" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1393" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1440" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1440" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1486" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1486" y="57"/>
+        </g>
+        <g data-key="AE08" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1540" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1630" y="95"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1630" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1630" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1595" y="132"><title>Key &lt;AE08&gt;, level Base: “8” U+0038 DIGIT EIGHT</title>8</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1595" y="57"><title>Key &lt;AE08&gt;, level Shift: “*” U+002A ASTERISK</title>*</text>
+          <text data-levels="4" data-slot="3" class="key label cap dead-key" x="1665" y="132"><title>Key &lt;AE08&gt;, level Level3: keysym dead_abovedot</title>◌̇</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1665" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1583" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1583" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1630" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1630" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1676" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1676" y="57"/>
+        </g>
+        <g data-key="AE09" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1730" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1820" y="95"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1820" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1820" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1785" y="132"><title>Key &lt;AE09&gt;, level Base: “9” U+0039 DIGIT NINE</title>9</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1785" y="57"><title>Key &lt;AE09&gt;, level Shift: “(” U+0028 LEFT PARENTHESIS</title>(</text>
+          <text data-levels="4" data-slot="3" class="key label cap dead-key" x="1855" y="132"><title>Key &lt;AE09&gt;, level Level3: keysym dead_acute</title>◌́</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1855" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1773" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1773" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1820" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1820" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1866" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1866" y="57"/>
+        </g>
+        <g data-key="AE10" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1920" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2010" y="95"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2010" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2010" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1975" y="132"><title>Key &lt;AE10&gt;, level Base: “0” U+0030 DIGIT ZERO</title>0</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1975" y="57"><title>Key &lt;AE10&gt;, level Shift: “)” U+0029 RIGHT PARENTHESIS</title>)</text>
+          <text data-levels="4" data-slot="3" class="key label cap dead-key" x="2045" y="132"><title>Key &lt;AE10&gt;, level Level3: keysym dead_doubleacute</title>◌̋</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2045" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1963" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1963" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2010" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2010" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2056" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2056" y="57"/>
+        </g>
+        <g data-key="AE11" class="key">
+          <use class="key color-001" href="#shape-NORM" x="2110" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2200" y="95"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2200" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2200" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2165" y="132"><title>Key &lt;AE11&gt;, level Base: “-” U+002D HYPHEN-MINUS</title>-</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2165" y="57"><title>Key &lt;AE11&gt;, level Shift: “_” U+005F LOW LINE</title>_</text>
+          <text data-levels="4" data-slot="3" class="key label cap dead-key" x="2235" y="132"><title>Key &lt;AE11&gt;, level Level3: keysym dead_diaeresis</title>◌̈</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2235" y="57"><title>Key &lt;AE11&gt;, level Shift + Level3: “–” U+2013 EN DASH</title>–</text>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2153" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2153" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2200" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2200" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2246" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2246" y="57"/>
+        </g>
+        <g data-key="AE12" class="key">
+          <use class="key color-001" href="#shape-NORM" x="2300" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2390" y="95"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2390" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2390" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2355" y="132"><title>Key &lt;AE12&gt;, level Base: “=” U+003D EQUALS SIGN</title>=</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2355" y="57"><title>Key &lt;AE12&gt;, level Shift: “+” U+002B PLUS SIGN</title>+</text>
+          <text data-levels="4" data-slot="3" class="key label cap dead-key" x="2425" y="132"><title>Key &lt;AE12&gt;, level Level3: keysym dead_cedilla</title>◌̧</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2425" y="57"><title>Key &lt;AE12&gt;, level Shift + Level3: “±” U+00B1 PLUS-MINUS SIGN</title>±</text>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2343" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2343" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2390" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2390" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2436" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2436" y="57"/>
+        </g>
+        <g data-key="BKSP" class="key">
+          <use class="key color-002" href="#shape-BKSP" x="2490" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2680" y="95"><title>Key &lt;BKSP&gt;, level Base: keysym BackSpace</title>⌫</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2680" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2680" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2595" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2595" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2765" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2765" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2566" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2566" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2680" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2680" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2793" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2793" y="57"/>
+        </g>
+      </g>
+      <g data-row="2" class="row">
+        <g data-key="TAB" class="key">
+          <use class="key color-002" href="#shape-TABK" x="20" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="160" y="285"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="160" y="322"><title>Key &lt;TAB&gt;, level Base: keysym Tab</title>⇥</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="160" y="247"><title>Key &lt;TAB&gt;, level Shift: keysym ISO_Left_Tab</title>⇤</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="100" y="322"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="100" y="247"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="220" y="322"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="220" y="247"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="80" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="80" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="160" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="160" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="240" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="240" y="247"/>
+        </g>
+        <g data-key="AD01" class="key">
+          <use class="key color-001" href="#shape-NORM" x="310" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="400" y="285"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="400" y="322"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="400" y="247"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="365" y="322"><title>Key &lt;AD01&gt;, level Base: “q” U+0071 LATIN SMALL LETTER Q</title>q</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="365" y="247"><title>Key &lt;AD01&gt;, level Shift: “Q” U+0051 LATIN CAPITAL LETTER Q</title>Q</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="435" y="322"><title>Key &lt;AD01&gt;, level Level3: “â” U+00E2 LATIN SMALL LETTER A WITH CIRCUMFLEX</title>â</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="435" y="247"><title>Key &lt;AD01&gt;, level Shift + Level3: “Â” U+00C2 LATIN CAPITAL LETTER A WITH CIRCUMFLEX</title>Â</text>
+          <text data-levels="6" data-slot="1" class="key label cap" x="353" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="353" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="400" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="400" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="446" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="446" y="247"/>
+        </g>
+        <g data-key="AD02" class="key">
+          <use class="key color-001" href="#shape-NORM" x="500" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="590" y="285"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="590" y="322"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="590" y="247"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="555" y="322"><title>Key &lt;AD02&gt;, level Base: “w” U+0077 LATIN SMALL LETTER W</title>w</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="555" y="247"><title>Key &lt;AD02&gt;, level Shift: “W” U+0057 LATIN CAPITAL LETTER W</title>W</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="625" y="322"><title>Key &lt;AD02&gt;, level Level3: “ß” U+00DF LATIN SMALL LETTER SHARP S</title>ß</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="625" y="247"><title>Key &lt;AD02&gt;, level Shift + Level3: “ẞ” U+1E9E LATIN CAPITAL LETTER SHARP S</title>ẞ</text>
+          <text data-levels="6" data-slot="1" class="key label cap" x="543" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="543" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="590" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="590" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="636" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="636" y="247"/>
+        </g>
+        <g data-key="AD03" class="key">
+          <use class="key color-001" href="#shape-NORM" x="690" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="780" y="285"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="780" y="322"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="780" y="247"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="745" y="322"><title>Key &lt;AD03&gt;, level Base: “e” U+0065 LATIN SMALL LETTER E</title>e</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="745" y="247"><title>Key &lt;AD03&gt;, level Shift: “E” U+0045 LATIN CAPITAL LETTER E</title>E</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="815" y="322"><title>Key &lt;AD03&gt;, level Level3: “€” U+20AC EURO SIGN</title>€</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="815" y="247"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="733" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="733" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="780" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="780" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="826" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="826" y="247"/>
+        </g>
+        <g data-key="AD04" class="key">
+          <use class="key color-001" href="#shape-NORM" x="880" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="970" y="285"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="970" y="322"><title>Key &lt;AD04&gt;, level Base: “r” U+0072 LATIN SMALL LETTER R</title>r</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="970" y="247"><title>Key &lt;AD04&gt;, level Shift: “R” U+0052 LATIN CAPITAL LETTER R</title>R</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="935" y="322"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="935" y="247"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1005" y="322"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1005" y="247"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="923" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="923" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="970" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="970" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1016" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1016" y="247"/>
+        </g>
+        <g data-key="AD05" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1070" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1160" y="285"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1160" y="322"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1160" y="247"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1125" y="322"><title>Key &lt;AD05&gt;, level Base: “t” U+0074 LATIN SMALL LETTER T</title>t</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1125" y="247"><title>Key &lt;AD05&gt;, level Shift: “T” U+0054 LATIN CAPITAL LETTER T</title>T</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1195" y="322"><title>Key &lt;AD05&gt;, level Level3: “ț” U+021B LATIN SMALL LETTER T WITH COMMA BELOW</title>ț</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1195" y="247"><title>Key &lt;AD05&gt;, level Shift + Level3: “Ț” U+021A LATIN CAPITAL LETTER T WITH COMMA BELOW</title>Ț</text>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1113" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1113" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1160" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1160" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1206" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1206" y="247"/>
+        </g>
+        <g data-key="AD06" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1260" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1350" y="285"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1350" y="322"><title>Key &lt;AD06&gt;, level Base: “y” U+0079 LATIN SMALL LETTER Y</title>y</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1350" y="247"><title>Key &lt;AD06&gt;, level Shift: “Y” U+0059 LATIN CAPITAL LETTER Y</title>Y</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1315" y="322"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1315" y="247"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1385" y="322"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1385" y="247"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1303" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1303" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1350" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1350" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1396" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1396" y="247"/>
+        </g>
+        <g data-key="AD07" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1450" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1540" y="285"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1540" y="322"><title>Key &lt;AD07&gt;, level Base: “u” U+0075 LATIN SMALL LETTER U</title>u</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1540" y="247"><title>Key &lt;AD07&gt;, level Shift: “U” U+0055 LATIN CAPITAL LETTER U</title>U</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1505" y="322"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1505" y="247"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1575" y="322"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1575" y="247"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1493" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1493" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1540" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1540" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1586" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1586" y="247"/>
+        </g>
+        <g data-key="AD08" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1640" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1730" y="285"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1730" y="322"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1730" y="247"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1695" y="322"><title>Key &lt;AD08&gt;, level Base: “i” U+0069 LATIN SMALL LETTER I</title>i</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1695" y="247"><title>Key &lt;AD08&gt;, level Shift: “I” U+0049 LATIN CAPITAL LETTER I</title>I</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1765" y="322"><title>Key &lt;AD08&gt;, level Level3: “î” U+00EE LATIN SMALL LETTER I WITH CIRCUMFLEX</title>î</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1765" y="247"><title>Key &lt;AD08&gt;, level Shift + Level3: “Î” U+00CE LATIN CAPITAL LETTER I WITH CIRCUMFLEX</title>Î</text>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1683" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1683" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1730" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1730" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1776" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1776" y="247"/>
+        </g>
+        <g data-key="AD09" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1830" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1920" y="285"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1920" y="322"><title>Key &lt;AD09&gt;, level Base: “o” U+006F LATIN SMALL LETTER O</title>o</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1920" y="247"><title>Key &lt;AD09&gt;, level Shift: “O” U+004F LATIN CAPITAL LETTER O</title>O</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1885" y="322"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1885" y="247"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1955" y="322"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1955" y="247"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1873" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1873" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1920" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1920" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1966" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1966" y="247"/>
+        </g>
+        <g data-key="AD10" class="key">
+          <use class="key color-001" href="#shape-NORM" x="2020" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2110" y="285"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2110" y="322"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2110" y="247"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2075" y="322"><title>Key &lt;AD10&gt;, level Base: “p” U+0070 LATIN SMALL LETTER P</title>p</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2075" y="247"><title>Key &lt;AD10&gt;, level Shift: “P” U+0050 LATIN CAPITAL LETTER P</title>P</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2145" y="322"><title>Key &lt;AD10&gt;, level Level3: “§” U+00A7 SECTION SIGN</title>§</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2145" y="247"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2063" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2063" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2110" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2110" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2156" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2156" y="247"/>
+        </g>
+        <g data-key="AD11" class="key">
+          <use class="key color-001" href="#shape-NORM" x="2210" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2300" y="285"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2300" y="322"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2300" y="247"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2265" y="322"><title>Key &lt;AD11&gt;, level Base: “[” U+005B LEFT SQUARE BRACKET</title>[</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2265" y="247"><title>Key &lt;AD11&gt;, level Shift: “{” U+007B LEFT CURLY BRACKET</title>{</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2335" y="322"><title>Key &lt;AD11&gt;, level Level3: “„” U+201E DOUBLE LOW-9 QUOTATION MARK</title>„</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2335" y="247"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2253" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2253" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2300" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2300" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2346" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2346" y="247"/>
+        </g>
+        <g data-key="AD12" class="key">
+          <use class="key color-001" href="#shape-NORM" x="2400" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2490" y="285"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2490" y="322"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2490" y="247"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2455" y="322"><title>Key &lt;AD12&gt;, level Base: “]” U+005D RIGHT SQUARE BRACKET</title>]</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2455" y="247"><title>Key &lt;AD12&gt;, level Shift: “}” U+007D RIGHT CURLY BRACKET</title>}</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2525" y="322"><title>Key &lt;AD12&gt;, level Level3: “”” U+201D RIGHT DOUBLE QUOTATION MARK</title>”</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2525" y="247"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2443" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2443" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2490" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2490" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2536" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2536" y="247"/>
+        </g>
+        <g data-key="RTRN" class="key">
+          <use class="key color-002" href="#shape-RTRN" x="2590" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2755" y="385"><title>Key &lt;RTRN&gt;, level Base: keysym Return</title>⏎</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2755" y="477"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2755" y="292"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2697" y="477"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2697" y="292"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2812" y="477"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2812" y="292"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2678" y="477"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2678" y="292"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2755" y="477"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2755" y="292"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2831" y="477"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2831" y="292"/>
+        </g>
+      </g>
+      <g data-row="3" class="row">
+        <g data-key="CAPS" class="key">
+          <use class="key color-002" href="#shape-CAPS" x="20" y="390"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="185" y="475"><title>Key &lt;CAPS&gt;, level Base: keysym Caps_Lock</title>⇫</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="185" y="512"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="185" y="437"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="112" y="512"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="112" y="437"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="257" y="512"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="257" y="437"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="88" y="512"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="88" y="437"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="185" y="512"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="185" y="437"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="281" y="512"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="281" y="437"/>
+        </g>
+        <g data-key="AC01" class="key">
+          <use class="key color-001" href="#shape-NORM" x="360" y="390"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="450" y="475"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="450" y="512"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="450" y="437"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="415" y="512"><title>Key &lt;AC01&gt;, level Base: “a” U+0061 LATIN SMALL LETTER A</title>a</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="415" y="437"><title>Key &lt;AC01&gt;, level Shift: “A” U+0041 LATIN CAPITAL LETTER A</title>A</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="485" y="512"><title>Key &lt;AC01&gt;, level Level3: “ă” U+0103 LATIN SMALL LETTER A WITH BREVE</title>ă</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="485" y="437"><title>Key &lt;AC01&gt;, level Shift + Level3: “Ă” U+0102 LATIN CAPITAL LETTER A WITH BREVE</title>Ă</text>
+          <text data-levels="6" data-slot="1" class="key label cap" x="403" y="512"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="403" y="437"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="450" y="512"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="450" y="437"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="496" y="512"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="496" y="437"/>
+        </g>
+        <g data-key="AC02" class="key">
+          <use class="key color-001" href="#shape-NORM" x="550" y="390"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="640" y="475"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="640" y="512"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="640" y="437"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="605" y="512"><title>Key &lt;AC02&gt;, level Base: “s” U+0073 LATIN SMALL LETTER S</title>s</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="605" y="437"><title>Key &lt;AC02&gt;, level Shift: “S” U+0053 LATIN CAPITAL LETTER S</title>S</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="675" y="512"><title>Key &lt;AC02&gt;, level Level3: “ș” U+0219 LATIN SMALL LETTER S WITH COMMA BELOW</title>ș</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="675" y="437"><title>Key &lt;AC02&gt;, level Shift + Level3: “Ș” U+0218 LATIN CAPITAL LETTER S WITH COMMA BELOW</title>Ș</text>
+          <text data-levels="6" data-slot="1" class="key label cap" x="593" y="512"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="593" y="437"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="640" y="512"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="640" y="437"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="686" y="512"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="686" y="437"/>
+        </g>
+        <g data-key="AC03" class="key">
+          <use class="key color-001" href="#shape-NORM" x="740" y="390"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="830" y="475"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="830" y="512"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="830" y="437"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="795" y="512"><title>Key &lt;AC03&gt;, level Base: “d” U+0064 LATIN SMALL LETTER D</title>d</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="795" y="437"><title>Key &lt;AC03&gt;, level Shift: “D” U+0044 LATIN CAPITAL LETTER D</title>D</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="865" y="512"><title>Key &lt;AC03&gt;, level Level3: “đ” U+0111 LATIN SMALL LETTER D WITH STROKE</title>đ</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="865" y="437"><title>Key &lt;AC03&gt;, level Shift + Level3: “Đ” U+0110 LATIN CAPITAL LETTER D WITH STROKE</title>Đ</text>
+          <text data-levels="6" data-slot="1" class="key label cap" x="783" y="512"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="783" y="437"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="830" y="512"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="830" y="437"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="876" y="512"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="876" y="437"/>
+        </g>
+        <g data-key="AC04" class="key">
+          <use class="key color-001" href="#shape-NORM" x="930" y="390"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1020" y="475"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1020" y="512"><title>Key &lt;AC04&gt;, level Base: “f” U+0066 LATIN SMALL LETTER F</title>f</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1020" y="437"><title>Key &lt;AC04&gt;, level Shift: “F” U+0046 LATIN CAPITAL LETTER F</title>F</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="985" y="512"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="985" y="437"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1055" y="512"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1055" y="437"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="973" y="512"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="973" y="437"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1020" y="512"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1020" y="437"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1066" y="512"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1066" y="437"/>
+        </g>
+        <g data-key="AC05" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1120" y="390"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1210" y="475"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1210" y="512"><title>Key &lt;AC05&gt;, level Base: “g” U+0067 LATIN SMALL LETTER G</title>g</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1210" y="437"><title>Key &lt;AC05&gt;, level Shift: “G” U+0047 LATIN CAPITAL LETTER G</title>G</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1175" y="512"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1175" y="437"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1245" y="512"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1245" y="437"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1163" y="512"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1163" y="437"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1210" y="512"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1210" y="437"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1256" y="512"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1256" y="437"/>
+        </g>
+        <g data-key="AC06" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1310" y="390"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1400" y="475"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1400" y="512"><title>Key &lt;AC06&gt;, level Base: “h” U+0068 LATIN SMALL LETTER H</title>h</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1400" y="437"><title>Key &lt;AC06&gt;, level Shift: “H” U+0048 LATIN CAPITAL LETTER H</title>H</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1365" y="512"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1365" y="437"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1435" y="512"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1435" y="437"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1353" y="512"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1353" y="437"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1400" y="512"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1400" y="437"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1446" y="512"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1446" y="437"/>
+        </g>
+        <g data-key="AC07" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1500" y="390"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1590" y="475"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1590" y="512"><title>Key &lt;AC07&gt;, level Base: “j” U+006A LATIN SMALL LETTER J</title>j</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1590" y="437"><title>Key &lt;AC07&gt;, level Shift: “J” U+004A LATIN CAPITAL LETTER J</title>J</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1555" y="512"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1555" y="437"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1625" y="512"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1625" y="437"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1543" y="512"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1543" y="437"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1590" y="512"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1590" y="437"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1636" y="512"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1636" y="437"/>
+        </g>
+        <g data-key="AC08" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1690" y="390"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1780" y="475"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1780" y="512"><title>Key &lt;AC08&gt;, level Base: “k” U+006B LATIN SMALL LETTER K</title>k</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1780" y="437"><title>Key &lt;AC08&gt;, level Shift: “K” U+004B LATIN CAPITAL LETTER K</title>K</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1745" y="512"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1745" y="437"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1815" y="512"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1815" y="437"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1733" y="512"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1733" y="437"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1780" y="512"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1780" y="437"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1826" y="512"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1826" y="437"/>
+        </g>
+        <g data-key="AC09" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1880" y="390"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1970" y="475"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1970" y="512"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1970" y="437"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1935" y="512"><title>Key &lt;AC09&gt;, level Base: “l” U+006C LATIN SMALL LETTER L</title>l</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1935" y="437"><title>Key &lt;AC09&gt;, level Shift: “L” U+004C LATIN CAPITAL LETTER L</title>L</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2005" y="512"><title>Key &lt;AC09&gt;, level Level3: “ł” U+0142 LATIN SMALL LETTER L WITH STROKE</title>ł</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2005" y="437"><title>Key &lt;AC09&gt;, level Shift + Level3: “Ł” U+0141 LATIN CAPITAL LETTER L WITH STROKE</title>Ł</text>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1923" y="512"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1923" y="437"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1970" y="512"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1970" y="437"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2016" y="512"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2016" y="437"/>
+        </g>
+        <g data-key="AC10" class="key">
+          <use class="key color-001" href="#shape-NORM" x="2070" y="390"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2160" y="475"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2160" y="512"><title>Key &lt;AC10&gt;, level Base: “;” U+003B SEMICOLON</title>;</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2160" y="437"><title>Key &lt;AC10&gt;, level Shift: “:” U+003A COLON</title>:</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2125" y="512"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2125" y="437"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2195" y="512"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2195" y="437"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2113" y="512"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2113" y="437"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2160" y="512"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2160" y="437"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2206" y="512"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2206" y="437"/>
+        </g>
+        <g data-key="AC11" class="key">
+          <use class="key color-001" href="#shape-NORM" x="2260" y="390"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2350" y="475"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2350" y="512"><title>Key &lt;AC11&gt;, level Base: “'” U+0027 APOSTROPHE</title>'</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2350" y="437"><title>Key &lt;AC11&gt;, level Shift: “"” U+0022 QUOTATION MARK</title>"</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2315" y="512"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2315" y="437"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2385" y="512"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2385" y="437"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2303" y="512"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2303" y="437"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2350" y="512"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2350" y="437"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2396" y="512"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2396" y="437"/>
+        </g>
+        <g data-key="BKSL" class="key">
+          <use class="key color-001" href="#shape-NORM" x="2450" y="390"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2540" y="475"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2540" y="512"><title>Key &lt;BKSL&gt;, level Base: “\” U+005C REVERSE SOLIDUS</title>\</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2540" y="437"><title>Key &lt;BKSL&gt;, level Shift: “|” U+007C VERTICAL LINE</title>|</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2505" y="512"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2505" y="437"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2575" y="512"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2575" y="437"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2493" y="512"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2493" y="437"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2540" y="512"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2540" y="437"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2586" y="512"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2586" y="437"/>
+        </g>
+      </g>
+      <g data-row="4" class="row">
+        <g data-key="LFSH" class="key">
+          <use class="key color-002" href="#shape-LFSH" x="20" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="135" y="665"><title>Key &lt;LFSH&gt;, level Base: keysym Shift_L</title>⇧</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="135" y="702"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="135" y="627"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="87" y="702"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="87" y="627"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="182" y="702"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="182" y="627"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="71" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="71" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="135" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="135" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="198" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="198" y="627"/>
+        </g>
+        <g data-key="LSGT" class="key">
+          <use class="key color-001" href="#shape-NORM" x="260" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="350" y="665"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="350" y="702"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="350" y="627"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="315" y="702"><title>Key &lt;LSGT&gt;, level Base: “\” U+005C REVERSE SOLIDUS</title>\</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="315" y="627"><title>Key &lt;LSGT&gt;, level Shift: “|” U+007C VERTICAL LINE</title>|</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="385" y="702"><title>Key &lt;LSGT&gt;, level Level3: “|” U+007C VERTICAL LINE</title>|</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="385" y="627"><title>Key &lt;LSGT&gt;, level Shift + Level3: “¦” U+00A6 BROKEN BAR</title>¦</text>
+          <text data-levels="6" data-slot="1" class="key label cap" x="303" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="303" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="350" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="350" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="396" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="396" y="627"/>
+        </g>
+        <g data-key="AB01" class="key">
+          <use class="key color-001" href="#shape-NORM" x="450" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="540" y="665"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="540" y="702"><title>Key &lt;AB01&gt;, level Base: “z” U+007A LATIN SMALL LETTER Z</title>z</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="540" y="627"><title>Key &lt;AB01&gt;, level Shift: “Z” U+005A LATIN CAPITAL LETTER Z</title>Z</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="505" y="702"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="505" y="627"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="575" y="702"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="575" y="627"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="493" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="493" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="540" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="540" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="586" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="586" y="627"/>
+        </g>
+        <g data-key="AB02" class="key">
+          <use class="key color-001" href="#shape-NORM" x="640" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="730" y="665"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="730" y="702"><title>Key &lt;AB02&gt;, level Base: “x” U+0078 LATIN SMALL LETTER X</title>x</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="730" y="627"><title>Key &lt;AB02&gt;, level Shift: “X” U+0058 LATIN CAPITAL LETTER X</title>X</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="695" y="702"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="695" y="627"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="765" y="702"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="765" y="627"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="683" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="683" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="730" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="730" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="776" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="776" y="627"/>
+        </g>
+        <g data-key="AB03" class="key">
+          <use class="key color-001" href="#shape-NORM" x="830" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="920" y="665"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="920" y="702"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="920" y="627"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="885" y="702"><title>Key &lt;AB03&gt;, level Base: “c” U+0063 LATIN SMALL LETTER C</title>c</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="885" y="627"><title>Key &lt;AB03&gt;, level Shift: “C” U+0043 LATIN CAPITAL LETTER C</title>C</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="955" y="702"><title>Key &lt;AB03&gt;, level Level3: “©” U+00A9 COPYRIGHT SIGN</title>©</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="955" y="627"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="873" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="873" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="920" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="920" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="966" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="966" y="627"/>
+        </g>
+        <g data-key="AB04" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1020" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1110" y="665"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1110" y="702"><title>Key &lt;AB04&gt;, level Base: “v” U+0076 LATIN SMALL LETTER V</title>v</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1110" y="627"><title>Key &lt;AB04&gt;, level Shift: “V” U+0056 LATIN CAPITAL LETTER V</title>V</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1075" y="702"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1075" y="627"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1145" y="702"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1145" y="627"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1063" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1063" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1110" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1110" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1156" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1156" y="627"/>
+        </g>
+        <g data-key="AB05" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1210" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1300" y="665"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1300" y="702"><title>Key &lt;AB05&gt;, level Base: “b” U+0062 LATIN SMALL LETTER B</title>b</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1300" y="627"><title>Key &lt;AB05&gt;, level Shift: “B” U+0042 LATIN CAPITAL LETTER B</title>B</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1265" y="702"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1265" y="627"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1335" y="702"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1335" y="627"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1253" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1253" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1300" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1300" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1346" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1346" y="627"/>
+        </g>
+        <g data-key="AB06" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1400" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1490" y="665"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1490" y="702"><title>Key &lt;AB06&gt;, level Base: “n” U+006E LATIN SMALL LETTER N</title>n</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1490" y="627"><title>Key &lt;AB06&gt;, level Shift: “N” U+004E LATIN CAPITAL LETTER N</title>N</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1455" y="702"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1455" y="627"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1525" y="702"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1525" y="627"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1443" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1443" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1490" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1490" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1536" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1536" y="627"/>
+        </g>
+        <g data-key="AB07" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1590" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1680" y="665"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1680" y="702"><title>Key &lt;AB07&gt;, level Base: “m” U+006D LATIN SMALL LETTER M</title>m</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1680" y="627"><title>Key &lt;AB07&gt;, level Shift: “M” U+004D LATIN CAPITAL LETTER M</title>M</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1645" y="702"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1645" y="627"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1715" y="702"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1715" y="627"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1633" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1633" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1680" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1680" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1726" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1726" y="627"/>
+        </g>
+        <g data-key="AB08" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1780" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1870" y="665"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1870" y="702"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1870" y="627"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1835" y="702"><title>Key &lt;AB08&gt;, level Base: “,” U+002C COMMA</title>,</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1835" y="627"><title>Key &lt;AB08&gt;, level Shift: “&lt;” U+003C LESS-THAN SIGN</title>&lt;</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1905" y="702"><title>Key &lt;AB08&gt;, level Level3: “«” U+00AB LEFT-POINTING DOUBLE ANGLE QUOTATION MARK</title>«</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1905" y="627"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1823" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1823" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1870" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1870" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1916" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1916" y="627"/>
+        </g>
+        <g data-key="AB09" class="key">
+          <use class="key color-001" href="#shape-NORM" x="1970" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2060" y="665"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2060" y="702"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2060" y="627"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2025" y="702"><title>Key &lt;AB09&gt;, level Base: “.” U+002E FULL STOP</title>.</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2025" y="627"><title>Key &lt;AB09&gt;, level Shift: “&gt;” U+003E GREATER-THAN SIGN</title>&gt;</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2095" y="702"><title>Key &lt;AB09&gt;, level Level3: “»” U+00BB RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK</title>»</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2095" y="627"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2013" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2013" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2060" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2060" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2106" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2106" y="627"/>
+        </g>
+        <g data-key="AB10" class="key">
+          <use class="key color-001" href="#shape-NORM" x="2160" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2250" y="665"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2250" y="702"><title>Key &lt;AB10&gt;, level Base: “/” U+002F SOLIDUS</title>/</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2250" y="627"><title>Key &lt;AB10&gt;, level Shift: “?” U+003F QUESTION MARK</title>?</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2215" y="702"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2215" y="627"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2285" y="702"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2285" y="627"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2203" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2203" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2250" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2250" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2296" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2296" y="627"/>
+        </g>
+        <g data-key="RTSH" class="key">
+          <use class="key color-002" href="#shape-RTSH" x="2350" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2610" y="665"><title>Key &lt;RTSH&gt;, level Base: keysym Shift_R</title>⇧</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2610" y="702"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2610" y="627"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2490" y="702"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2490" y="627"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2730" y="702"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2730" y="627"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2450" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2450" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2610" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2610" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2770" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2770" y="627"/>
+        </g>
+      </g>
+      <g data-row="5" class="row">
+        <g data-key="LCTL" class="key">
+          <use class="key color-002" href="#shape-MODK" x="20" y="770"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="160" y="855"><title>Key &lt;LCTL&gt;, level Base: keysym Control_L</title>Ctrl</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="160" y="892"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="160" y="817"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="100" y="892"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="100" y="817"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="220" y="892"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="220" y="817"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="80" y="892"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="80" y="817"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="160" y="892"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="160" y="817"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="240" y="892"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="240" y="817"/>
+        </g>
+        <g data-key="LWIN" class="key">
+          <use class="key color-002" href="#shape-SMOD" x="310" y="770"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="425" y="855"><title>Key &lt;LWIN&gt;, level Base: keysym Super_L</title>❖</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="425" y="892"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="425" y="817"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="377" y="892"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="377" y="817"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="472" y="892"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="472" y="817"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="361" y="892"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="361" y="817"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="425" y="892"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="425" y="817"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="488" y="892"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="488" y="817"/>
+        </g>
+        <g data-key="LALT" class="key">
+          <use class="key color-002" href="#shape-SMOD" x="550" y="770"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="665" y="855"><title>Key &lt;LALT&gt;, level Base: keysym Alt_L</title>Alt</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="665" y="892"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="665" y="817"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="617" y="892"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="617" y="817"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="712" y="892"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="712" y="817"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="601" y="892"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="601" y="817"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="665" y="892"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="665" y="817"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="728" y="892"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="728" y="817"/>
+        </g>
+        <g data-key="SPCE" class="key">
+          <use class="key color-001" href="#shape-SPCE" x="790" y="770"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1325" y="855"><title>Key &lt;SPCE&gt;, level Base: keysym space</title>␣</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1325" y="892"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1325" y="817"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1067" y="892"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1067" y="817"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="1582" y="892"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="1582" y="817"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="981" y="892"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="981" y="817"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1325" y="892"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1325" y="817"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="1668" y="892"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="1668" y="817"/>
+        </g>
+        <g data-key="RALT" class="key">
+          <use class="key color-002" href="#shape-SMOD" x="1870" y="770"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="1985" y="855"><title>Key &lt;RALT&gt;, level Base: keysym ISO_Level3_Shift</title>AltGr</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="1985" y="892"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="1985" y="817"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="1937" y="892"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="1937" y="817"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2032" y="892"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2032" y="817"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="1921" y="892"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="1921" y="817"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="1985" y="892"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="1985" y="817"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2048" y="892"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2048" y="817"/>
+        </g>
+        <g data-key="RWIN" class="key">
+          <use class="key color-002" href="#shape-SMOD" x="2110" y="770"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2225" y="855"><title>Key &lt;RWIN&gt;, level Base: keysym Super_R</title>❖</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2225" y="892"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2225" y="817"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2177" y="892"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2177" y="817"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2272" y="892"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2272" y="817"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2161" y="892"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2161" y="817"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2225" y="892"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2225" y="817"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2288" y="892"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2288" y="817"/>
+        </g>
+        <g data-key="COMP" class="key">
+          <use class="key color-002" href="#shape-SMOD" x="2350" y="770"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2465" y="855"><title>Key &lt;COMP&gt;, level Base: keysym Menu</title>▤</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2465" y="892"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2465" y="817"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2417" y="892"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2417" y="817"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2512" y="892"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2512" y="817"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2401" y="892"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2401" y="817"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2465" y="892"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2465" y="817"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2528" y="892"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2528" y="817"/>
+        </g>
+        <g data-key="RCTL" class="key">
+          <use class="key color-002" href="#shape-MODK" x="2590" y="770"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="2730" y="855"><title>Key &lt;RCTL&gt;, level Base: keysym Control_R</title>Ctrl</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="2730" y="892"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="2730" y="817"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="2670" y="892"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="2670" y="817"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="2790" y="892"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="2790" y="817"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="2650" y="892"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="2650" y="817"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="2730" y="892"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="2730" y="817"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="2810" y="892"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="2810" y="817"/>
+        </g>
+      </g>
+      </g>
+    <!-- Begin Section 'Editing' -->
+    <g id="section-Editing-2" class="section" transform="translate(3120,610) rotate(0)">
+      <g data-row="1" class="row">
+        <g data-key="INS" class="key">
+          <use class="key color-002" href="#shape-NORM" x="20" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="110" y="95"><title>Key &lt;INS&gt;, level Base: keysym Insert</title>⎀</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="110" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="110" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="75" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="75" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="145" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="145" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="63" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="63" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="110" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="110" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="156" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="156" y="57"/>
+        </g>
+        <g data-key="HOME" class="key">
+          <use class="key color-002" href="#shape-NORM" x="210" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="300" y="95"><title>Key &lt;HOME&gt;, level Base: keysym Home</title>⇱</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="300" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="300" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="265" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="265" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="335" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="335" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="253" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="253" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="300" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="300" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="346" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="346" y="57"/>
+        </g>
+        <g data-key="PGUP" class="key">
+          <use class="key color-002" href="#shape-NORM" x="400" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="490" y="95"><title>Key &lt;PGUP&gt;, level Base: keysym Prior</title>⎗</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="490" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="490" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="455" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="455" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="525" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="525" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="443" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="443" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="490" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="490" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="536" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="536" y="57"/>
+        </g>
+      </g>
+      <g data-row="2" class="row">
+        <g data-key="DELE" class="key">
+          <use class="key color-002" href="#shape-NORM" x="20" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="110" y="285"><title>Key &lt;DELE&gt;, level Base: keysym Delete</title>⌦</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="110" y="322"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="110" y="247"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="75" y="322"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="75" y="247"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="145" y="322"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="145" y="247"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="63" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="63" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="110" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="110" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="156" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="156" y="247"/>
+        </g>
+        <g data-key="END" class="key">
+          <use class="key color-002" href="#shape-NORM" x="210" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="300" y="285"><title>Key &lt;END&gt;, level Base: keysym End</title>⇲</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="300" y="322"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="300" y="247"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="265" y="322"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="265" y="247"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="335" y="322"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="335" y="247"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="253" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="253" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="300" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="300" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="346" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="346" y="247"/>
+        </g>
+        <g data-key="PGDN" class="key">
+          <use class="key color-002" href="#shape-NORM" x="400" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="490" y="285"><title>Key &lt;PGDN&gt;, level Base: keysym Next</title>⎘</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="490" y="322"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="490" y="247"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="455" y="322"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="455" y="247"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="525" y="322"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="525" y="247"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="443" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="443" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="490" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="490" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="536" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="536" y="247"/>
+        </g>
+      </g>
+      <g data-row="3" class="row">
+        <g data-key="UP" class="key">
+          <use class="key color-002" href="#shape-NORM" x="210" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="300" y="665"><title>Key &lt;UP&gt;, level Base: keysym Up</title>⬆</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="300" y="702"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="300" y="627"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="265" y="702"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="265" y="627"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="335" y="702"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="335" y="627"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="253" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="253" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="300" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="300" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="346" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="346" y="627"/>
+        </g>
+      </g>
+      <g data-row="4" class="row">
+        <g data-key="LEFT" class="key">
+          <use class="key color-002" href="#shape-NORM" x="20" y="770"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="110" y="855"><title>Key &lt;LEFT&gt;, level Base: keysym Left</title>⬅</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="110" y="892"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="110" y="817"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="75" y="892"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="75" y="817"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="145" y="892"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="145" y="817"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="63" y="892"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="63" y="817"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="110" y="892"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="110" y="817"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="156" y="892"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="156" y="817"/>
+        </g>
+        <g data-key="DOWN" class="key">
+          <use class="key color-002" href="#shape-NORM" x="210" y="770"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="300" y="855"><title>Key &lt;DOWN&gt;, level Base: keysym Down</title>⬇</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="300" y="892"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="300" y="817"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="265" y="892"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="265" y="817"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="335" y="892"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="335" y="817"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="253" y="892"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="253" y="817"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="300" y="892"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="300" y="817"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="346" y="892"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="346" y="817"/>
+        </g>
+        <g data-key="RGHT" class="key">
+          <use class="key color-002" href="#shape-NORM" x="400" y="770"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="490" y="855"><title>Key &lt;RGHT&gt;, level Base: keysym Right</title>➡</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="490" y="892"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="490" y="817"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="455" y="892"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="455" y="817"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="525" y="892"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="525" y="817"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="443" y="892"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="443" y="817"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="490" y="892"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="490" y="817"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="536" y="892"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="536" y="817"/>
+        </g>
+      </g>
+      </g>
+    <!-- Begin Section 'Keypad' -->
+    <g id="section-Keypad-2" class="section" transform="translate(3760,610) rotate(0)">
+      <g data-row="1" class="row">
+        <g data-key="NMLK" class="key">
+          <use class="key color-002" href="#shape-NORM" x="20" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="110" y="95"><title>Key &lt;NMLK&gt;, level Base: keysym Num_Lock</title>⇭</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="110" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="110" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="75" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="75" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="145" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="145" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="63" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="63" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="110" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="110" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="156" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="156" y="57"/>
+        </g>
+        <g data-key="KPDV" class="key">
+          <use class="key color-002" href="#shape-NORM" x="210" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="300" y="95"><title>Key &lt;KPDV&gt;, level Base: “/” U+002F SOLIDUS</title>/</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="300" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="300" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="265" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="265" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="335" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="335" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="253" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="253" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="300" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="300" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="346" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="346" y="57"/>
+        </g>
+        <g data-key="KPMU" class="key">
+          <use class="key color-002" href="#shape-NORM" x="400" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="490" y="95"><title>Key &lt;KPMU&gt;, level Base: “*” U+002A ASTERISK</title>*</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="490" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="490" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="455" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="455" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="525" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="525" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="443" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="443" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="490" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="490" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="536" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="536" y="57"/>
+        </g>
+        <g data-key="KPSU" class="key">
+          <use class="key color-002" href="#shape-NORM" x="590" y="10"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="680" y="95"><title>Key &lt;KPSU&gt;, level Base: “-” U+002D HYPHEN-MINUS</title>-</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="680" y="132"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="680" y="57"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="645" y="132"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="645" y="57"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="715" y="132"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="715" y="57"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="633" y="132"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="633" y="57"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="680" y="132"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="680" y="57"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="726" y="132"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="726" y="57"/>
+        </g>
+      </g>
+      <g data-row="2" class="row">
+        <g data-key="KP7" class="key">
+          <use class="key color-001" href="#shape-NORM" x="20" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="110" y="285"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="110" y="322"><title>Key &lt;KP7&gt;, level Base: keysym KP_Home</title>⇱</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="110" y="247"><title>Key &lt;KP7&gt;, level Base: “7” U+0037 DIGIT SEVEN</title>7</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="75" y="322"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="75" y="247"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="145" y="322"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="145" y="247"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="63" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="63" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="110" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="110" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="156" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="156" y="247"/>
+        </g>
+        <g data-key="KP8" class="key">
+          <use class="key color-001" href="#shape-NORM" x="210" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="300" y="285"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="300" y="322"><title>Key &lt;KP8&gt;, level Base: keysym KP_Up</title>⬆</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="300" y="247"><title>Key &lt;KP8&gt;, level Base: “8” U+0038 DIGIT EIGHT</title>8</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="265" y="322"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="265" y="247"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="335" y="322"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="335" y="247"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="253" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="253" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="300" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="300" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="346" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="346" y="247"/>
+        </g>
+        <g data-key="KP9" class="key">
+          <use class="key color-001" href="#shape-NORM" x="400" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="490" y="285"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="490" y="322"><title>Key &lt;KP9&gt;, level Base: keysym KP_Prior</title>⎗</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="490" y="247"><title>Key &lt;KP9&gt;, level Base: “9” U+0039 DIGIT NINE</title>9</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="455" y="322"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="455" y="247"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="525" y="322"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="525" y="247"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="443" y="322"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="443" y="247"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="490" y="322"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="490" y="247"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="536" y="322"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="536" y="247"/>
+        </g>
+        <g data-key="KPAD" class="key">
+          <use class="key color-002" href="#shape-KPAD" x="590" y="200"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="680" y="380"><title>Key &lt;KPAD&gt;, level Base: “+” U+002B PLUS SIGN</title>+</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="680" y="465"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="680" y="295"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="645" y="465"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="645" y="295"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="715" y="465"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="715" y="295"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="633" y="465"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="633" y="295"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="680" y="465"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="680" y="295"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="726" y="465"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="726" y="295"/>
+        </g>
+      </g>
+      <g data-row="3" class="row">
+        <g data-key="KP4" class="key">
+          <use class="key color-001" href="#shape-NORM" x="20" y="390"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="110" y="475"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="110" y="512"><title>Key &lt;KP4&gt;, level Base: keysym KP_Left</title>⬅</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="110" y="437"><title>Key &lt;KP4&gt;, level Base: “4” U+0034 DIGIT FOUR</title>4</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="75" y="512"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="75" y="437"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="145" y="512"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="145" y="437"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="63" y="512"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="63" y="437"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="110" y="512"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="110" y="437"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="156" y="512"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="156" y="437"/>
+        </g>
+        <g data-key="KP5" class="key">
+          <use class="key color-001" href="#shape-NORM" x="210" y="390"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="300" y="475"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="300" y="512"><title>Key &lt;KP5&gt;, level Base: keysym KP_Begin</title>Begin</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="300" y="437"><title>Key &lt;KP5&gt;, level Base: “5” U+0035 DIGIT FIVE</title>5</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="265" y="512"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="265" y="437"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="335" y="512"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="335" y="437"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="253" y="512"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="253" y="437"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="300" y="512"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="300" y="437"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="346" y="512"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="346" y="437"/>
+        </g>
+        <g data-key="KP6" class="key">
+          <use class="key color-001" href="#shape-NORM" x="400" y="390"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="490" y="475"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="490" y="512"><title>Key &lt;KP6&gt;, level Base: keysym KP_Right</title>➡</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="490" y="437"><title>Key &lt;KP6&gt;, level Base: “6” U+0036 DIGIT SIX</title>6</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="455" y="512"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="455" y="437"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="525" y="512"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="525" y="437"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="443" y="512"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="443" y="437"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="490" y="512"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="490" y="437"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="536" y="512"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="536" y="437"/>
+        </g>
+      </g>
+      <g data-row="4" class="row">
+        <g data-key="KP1" class="key">
+          <use class="key color-001" href="#shape-NORM" x="20" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="110" y="665"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="110" y="702"><title>Key &lt;KP1&gt;, level Base: keysym KP_End</title>⇲</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="110" y="627"><title>Key &lt;KP1&gt;, level Base: “1” U+0031 DIGIT ONE</title>1</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="75" y="702"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="75" y="627"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="145" y="702"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="145" y="627"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="63" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="63" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="110" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="110" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="156" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="156" y="627"/>
+        </g>
+        <g data-key="KP2" class="key">
+          <use class="key color-001" href="#shape-NORM" x="210" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="300" y="665"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="300" y="702"><title>Key &lt;KP2&gt;, level Base: keysym KP_Down</title>⬇</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="300" y="627"><title>Key &lt;KP2&gt;, level Base: “2” U+0032 DIGIT TWO</title>2</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="265" y="702"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="265" y="627"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="335" y="702"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="335" y="627"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="253" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="253" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="300" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="300" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="346" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="346" y="627"/>
+        </g>
+        <g data-key="KP3" class="key">
+          <use class="key color-001" href="#shape-NORM" x="400" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="490" y="665"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="490" y="702"><title>Key &lt;KP3&gt;, level Base: keysym KP_Next</title>⎘</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="490" y="627"><title>Key &lt;KP3&gt;, level Base: “3” U+0033 DIGIT THREE</title>3</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="455" y="702"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="455" y="627"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="525" y="702"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="525" y="627"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="443" y="702"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="443" y="627"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="490" y="702"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="490" y="627"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="536" y="702"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="536" y="627"/>
+        </g>
+        <g data-key="KPEN" class="key">
+          <use class="key color-002" href="#shape-KPAD" x="590" y="580"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="680" y="760"><title>Key &lt;KPEN&gt;, level Base: keysym KP_Enter</title>⎆</text>
+          <text data-levels="2" data-slot="1" class="key label cap" x="680" y="845"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="680" y="675"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="645" y="845"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="645" y="675"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="715" y="845"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="715" y="675"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="633" y="845"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="633" y="675"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="680" y="845"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="680" y="675"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="726" y="845"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="726" y="675"/>
+        </g>
+      </g>
+      <g data-row="5" class="row">
+        <g data-key="KP0" class="key">
+          <use class="key color-001" href="#shape-KP0" x="20" y="770"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="205" y="855"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="205" y="892"><title>Key &lt;KP0&gt;, level Base: keysym KP_Insert</title>⎀</text>
+          <text data-levels="2" data-slot="2" class="key label cap" x="205" y="817"><title>Key &lt;KP0&gt;, level Base: “0” U+0030 DIGIT ZERO</title>0</text>
+          <text data-levels="4" data-slot="1" class="key label cap" x="122" y="892"/>
+          <text data-levels="4" data-slot="2" class="key label cap" x="122" y="817"/>
+          <text data-levels="4" data-slot="3" class="key label cap" x="287" y="892"/>
+          <text data-levels="4" data-slot="4" class="key label cap" x="287" y="817"/>
+          <text data-levels="6" data-slot="1" class="key label cap" x="95" y="892"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="95" y="817"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="205" y="892"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="205" y="817"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="315" y="892"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="315" y="817"/>
+        </g>
+        <g data-key="KPDL" class="key">
+          <use class="key color-001" href="#shape-NORM" x="400" y="770"/>
+          <text data-levels="1" data-slot="1" class="key label cap" x="490" y="855"/>
+          <text data-levels="2" data-slot="1" class="key label cap" x="490" y="892"/>
+          <text data-levels="2" data-slot="2" class="key label cap" x="490" y="817"/>
+          <text data-levels="4" data-slot="1" class="key label cap" x="455" y="892"><title>Key &lt;KPDL&gt;, level Base: keysym KP_Delete</title>⌦</text>
+          <text data-levels="4" data-slot="2" class="key label cap" x="455" y="817"><title>Key &lt;KPDL&gt;, level Base: “.” U+002E FULL STOP</title>.</text>
+          <text data-levels="4" data-slot="3" class="key label cap" x="525" y="892"><title>Key &lt;KPDL&gt;, level Level3: “,” U+002C COMMA</title>,</text>
+          <text data-levels="4" data-slot="4" class="key label cap" x="525" y="817"><title>Key &lt;KPDL&gt;, level Shift + Level3: “,” U+002C COMMA</title>,</text>
+          <text data-levels="6" data-slot="1" class="key label cap" x="443" y="892"/>
+          <text data-levels="6" data-slot="2" class="key label cap" x="443" y="817"/>
+          <text data-levels="6" data-slot="3" class="key label cap" x="490" y="892"/>
+          <text data-levels="6" data-slot="4" class="key label cap" x="490" y="817"/>
+          <text data-levels="6" data-slot="5" class="key label cap" x="536" y="892"/>
+          <text data-levels="6" data-slot="6" class="key label cap" x="536" y="817"/>
+        </g>
+      </g>
+      </g>
+    </g>
+</svg>
