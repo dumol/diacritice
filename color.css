@@ -22,6 +22,7 @@ h3 {color: #000000}
 #content img {border: solid 2px #000000;}
 
 #footer {border: solid 1px #000000; background-color: #7f9fc0; color: #000000; text-align: right;}
+#footer a {color: #000000;}
 
 /*********************** Mega Add Style **************************/
 
@@ -50,6 +51,7 @@ h3 {color: #000000}
     #content a:hover {color: #ff9999;}
 
     #footer {border-color: #7f9fc0; background-color: #2b4560; color: #ffffff;}
+    #footer a {color: #8ab4e8;}
 
     .mega {border-color: #3f6b3e; background-color: #1d2b1d;}
     .mega a {color: #8ab4e8;}
