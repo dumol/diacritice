@@ -1,0 +1,25 @@
+name: Validate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    # Commits in this repository are checked on push, so only pull requests
+    # from forks need a run of their own.
+    if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name != github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install the validators
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libxml2-utils w3c-sgml-lib
+          npm install --prefix "$RUNNER_TEMP/vnu" vnu-jar@26.12.22
+      - name: Validate the pages, images and CSS
+        run: tests/validate.py "$RUNNER_TEMP/vnu/node_modules/vnu-jar/build/dist/vnu.jar"
