@@ -77,3 +77,18 @@ pre {
 
 #footer {clear: both; padding: 2px; padding-right: 5px;}
 h5 {margin: 0;}
+
+/* Phones: one column instead of three, and wide content scrolls on its own. */
+@media (max-width: 640px) {
+    body {display: flex; flex-direction: column;}
+    #cool-links, #footer {order: 1;}
+    #perm-links, #main-menu, #cool-links {float: none; width: auto; margin: 0; padding: 5px;}
+    #main-menu li {display: inline-block;}
+    #main-menu a {width: auto; padding: 5px 10px;}
+    #main-menu img {display: none;}
+    #content, #more-content {margin-left: 2%; margin-right: 2%; overflow-wrap: break-word;}
+    #more-content {overflow-x: auto;}
+    #more-content .aranjament {display: block; float: none; width: auto; max-width: 100%; margin: 8px 0;}
+    p {text-align: left;}
+    pre {margin-left: 0; margin-right: 0; overflow-x: auto;}
+}
