@@ -38,7 +38,9 @@ pre {
     color: black;
     background-color: #f9f9f9;
     font-family: "Andale Mono", "Lucida Console", monospace;
-	font-size: 90%
+	font-size: 90%;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
 }
 
 #perm-links {float: right; width: 260px; margin: 0; margin-top: 8px; margin-right: 5px; padding: 0; text-align: center;}
@@ -90,5 +92,5 @@ h5 {margin: 0;}
     #more-content {overflow-x: auto;}
     #more-content .aranjament {display: block; float: none; width: auto; max-width: 100%; margin: 8px 0;}
     p {text-align: left;}
-    pre {margin-left: 0; margin-right: 0; overflow-x: auto;}
+    pre {margin-left: 0; margin-right: 0; padding: 0.7em; font-size: 80%;}
 }
