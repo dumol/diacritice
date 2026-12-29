@@ -256,7 +256,14 @@ Această cheie controlează comportamentul iconiței de stare. Există trei opț
 
     <h2><span id="Contextul_traducerii"> Șiruri cu context</span></h2>
 
-    <p>Uneori mesajele ce trebuie traduse conțin informații privind contextul în care trebuie făcută traducerea. Contextul se află la începutul șirului de text și se termină cu caracterul <code>|</code>. Contextul nu trebuie tradus. Exemple:</p>
+    <p>Uneori mesajele ce trebuie traduse conțin informații privind contextul în care trebuie făcută traducerea. În fișierele PO actuale, contextul apare pe o linie separată, <code>msgctxt</code>, care trebuie lăsată neschimbată. Exemplu:</p>
+<pre>
+msgctxt "direction"
+msgid "Up"
+msgstr "În sus"
+</pre>
+
+    <p>În fișierele mai vechi, contextul se află la începutul șirului de text și se termină cu caracterul <code>|</code>. În acest caz, contextul nu trebuie nici tradus, nici păstrat în traducere. Exemple:</p>
 <pre>
 "direction|Up"    Original
 "direcție|Sus"    Greșit
