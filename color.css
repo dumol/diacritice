@@ -32,3 +32,35 @@ h3 {color: #000000}
 
 /********************* New class for logos **********************/
 .logos img {border: solid 0px #000000;}
+
+/* Dark mode, when the browser or the system asks for it. */
+:root {color-scheme: light dark;}
+@media (prefers-color-scheme: dark) {
+    body {background-color: #181a1b; color: #dddddd;}
+    h1 {border-color: #7f9fc0; background-color: #2b4560; color: #ffffff;}
+    h2, h3 {color: #ffffff;}
+    a:link {color: #8ab4e8;}
+    a:visited {color: #c3a6e8;}
+
+    #perm-links a, #main-menu a {border-color: #7f9fc0; background-color: #23364a; color: #ffffff;}
+    #perm-links a:hover, #main-menu a:hover {background-color: #3a5a7c;}
+    #main-menu li {border-color: #181a1b;}
+
+    #content a {color: #8ab4e8;}
+    #content a:hover {color: #ff9999;}
+
+    #footer {border-color: #7f9fc0; background-color: #2b4560; color: #ffffff;}
+
+    .mega {border-color: #3f6b3e; background-color: #1d2b1d;}
+    .mega a {color: #8ab4e8;}
+    .mega .link {color: #ffffff;}
+
+    pre {color: #dddddd; background-color: #222526;}
+    #more-content .aranjament img {background-color: #ffffff;}
+
+    /* These override the styles set inside the pages. */
+    #more-content th, #more-content td.antet {background-color: #2b4560; color: #ffffff;}
+    #more-content td.diferit {background-color: #23364a;}
+    #more-content tr[style*="background"] {background-color: #23364a !important;}
+    #more-content span[style*="color"] {color: #ff8a8a !important;}
+}
