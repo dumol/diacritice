@@ -70,7 +70,7 @@
         </ul>
         </li>
         <li><a href="#Constante_GTK">Constante GTK</a></li>
-        <li><a href="#Chei_de_configurare_GConf">Chei de configurare GConf</a></li>
+        <li><a href="#Chei_de_configurare_GConf">Chei de configurare GSettings și GConf</a></li>
         <li><a href="#Contextul_traducerii">Șiruri cu context</a></li>
     </ol>
 
@@ -223,10 +223,10 @@ This is determined by the value of myFavoriteColor.
 
     <p> Utilizatorul va vedea ceva de genul: <i>George are scorul 200</i>. Alternativa e pentru o exprimare de genul: <i>200 este scorul atins de George.</i></p>
 
-    <h2><span id="Chei_de_configurare_GConf"> Chei de configurare GConf</span></h2>
+    <h2><span id="Chei_de_configurare_GConf"> Chei de configurare GSettings și GConf</span></h2>
 
-    <p>De multe ori apar traduceri ce conțin numele cheii gconf sau valori acceptate de o cheie gconf.</p>
-    <p>Text original ce conține referințe la un nume de cheie gconf:</p>
+    <p>De multe ori apar traduceri ce conțin numele unei chei de configurare sau valori acceptate de o asemenea cheie. În GNOME, aceste chei sunt gestionate de GSettings, care a înlocuit mai vechiul GConf. Regula a rămas aceeași: numele cheilor și valorile acceptate de ele nu se traduc.</p>
+    <p>Text original ce conține referințe la un nume de cheie:</p>
 <pre>
 The port which the server will listen to if the 'use_alternative_port' key is set to true.
 Valid values are in the range from 5000 to 50000.
@@ -238,7 +238,7 @@ Portul pe care să asculte serverul în cazul în care cheia „use_alternative_
 Valorile valide sunt între 5000 și 50000.
 </pre>
 
-    <p>Text original cu valori acceptate de o cheie gconf:</p>
+    <p>Text original cu valori acceptate de o cheie:</p>
 <pre>
 This key controls the behavior of the status icon. There are three options:
   "always" - The icon will be always there;
