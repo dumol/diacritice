@@ -14,49 +14,41 @@
     <link rel="stylesheet" type="text/css" href="layout.css" />
     <link rel="stylesheet" type="text/css" href="color.css" />
     <style type="text/css">
-        table.statistice {
-        vertical-align: bottom;
+      table.statistice {
+        border-collapse: collapse;
+        margin: 0 auto;
       }
       td.statistice {
-        margin: 0px;
-        padding-left: 20px;
-        padding-right: 20px;
+        border-left: solid 1px #7f9fc0;
+        border-right: solid 1px #7f9fc0;
+        padding: 0 20px;
         line-height: 23px;
-        text-align: center;
+        text-align: left;
+        white-space: nowrap;
       }
       td.antet {
         background-color: #7f9fc0;
         font-weight: bold;
+        text-align: center;
       }
-      td.coloanaunu {
-        border-left: solid 1px #7f9fc0;
-        padding-right: 0px;
-        text-align: right;
-      }
-      td.coloanadoi {
-        padding-left: 10px;
-        text-align: left;
-      }
-      td.coloanatrei {
-        border-left: solid 1px #7f9fc0;
-        border-right: solid 1px #7f9fc0;
+      td.numar {
         text-align: right;
       }
       td.nota {
-        border-left: solid 1px #7f9fc0;
-        border-right: solid 1px #7f9fc0;
-        padding-left: 20px;
-        text-align: left;
-        height: 22px;
-        line-height: 10px;
-      }
-      td.notasus {
         border-top: solid 1px #7f9fc0;
-        vertical-align: bottom;
-      }
-      td.notajos {
         border-bottom: solid 1px #7f9fc0;
-        vertical-align: top;
+        padding: 5px 20px;
+        line-height: 18px;
+        white-space: normal;
+      }
+      @media (max-width: 640px) {
+        td.statistice {
+          padding-left: 12px;
+          padding-right: 12px;
+        }
+        td.antet {
+          white-space: normal;
+        }
       }
     </style>
 </head>
@@ -114,68 +106,43 @@
     <p><a name="dexonline"><b>DEX Online</b></a> este un dicționar explicativ al limbii române, disponibil <a href="https://dexonline.ro">online</a>, care conține definiții culese din diverse dicționare tipărite. Așa cum numele o arată, sursa primară pentru definiții este Dicționarul Explicativ al Limbii Române, publicat de Institutul de Lingvistică „Iorgu Iordan” la Editura Univers Enciclopedic, ediția 1998 (acronim consacrat: <em>DEX '98</em>). Însă cu timpul, definiții din alte dicționare românești importante s-au adăugat acestei baze de date. Astăzi DEX '98 a fost complet cules.</p>
      <p>Sursele acceptate de proiect pentru definiții noi sunt enumerate în <a href="https://wiki.dexonline.ro/wiki/Informa%C8%9Bii">pagina cu informații generale</a>. DEX Online este un proiect colaborativ, oricine poate contribui cu definiții noi (atât online, cât și offline). Codul proiectului este accesibil la <a href="https://github.com/dexonline/dexonline/">GitHub</a>, pentru instrucțiuni suplimentare despre instalarea unei cópii actualizate pe propriul calculator, vizitați pagina cu <a href="https://wiki.dexonline.ro/wiki/Instruc%C8%9Biuni_de_instalare">instrucțiuni de instalare</a>.</p>
     <p>Proiectul a fost inițiat de Cătălin Frâncu în august 2001. La început a avut o evoluție lentă și haotică, cu un fond de cuvinte destul de modest. Un efort susținut și sistematic a fost depus de membrii Federației Române de Scrabble care au reușit să dezvolte proiectul dincolo de o masă critică de cuvinte (2000 - 3000) fapt care a permis ca proiectul DEX Online să câștige o binemeritată popularitate. Odată trecut de această fază proiectul a cucerit valoroasa contribuție a multor alți <a href="https://dexonline.ro/top">voluntari</a> care cred în această idee. Natural, în aceste condiții favorabile, proiectul a căpătat nu numai o bogăție tot mai mare a lexiconului, ci și facilități noi necesare unei operări comode cu acest instrument lingvistic (<a href="https://wiki.dexonline.ro/wiki/Ajutor_pentru_c%C4%83utare">căutare folosind expresii regulare</a>, dar și alte facilități destinate contributorilor, de exemplu formatare interactivă a definiției). Iată și câteva cifre statistice care reflectă evoluția remarcabilă a acestui proiect:</p>
-    <div style="margin-left: 20%;">
-        <table class="statistice" cellpadding="0" cellspacing="0">
-          <tr>
-            <td colspan="2" class="statistice antet">Dată</td>
-            <td class="statistice antet">Număr de definiții</td>
-          </tr>
-
-          <tr>
-            <td class="statistice coloanaunu">decembrie</td>
-            <td class="statistice coloanadoi">2001 <sup>(*</sup></td>
-            <td class="statistice coloanatrei">40</td>
-          </tr>
-
-          <tr style="background-color: #cfe0f0;">
-            <td class="statistice coloanaunu">iunie</td>
-            <td class="statistice coloanadoi">2003 <sup>(*</sup></td>
-            <td class="statistice coloanatrei">20.000</td>
-          </tr>
-
-          <tr>
-            <td class="statistice coloanaunu">15 februarie</td>
-            <td class="statistice coloanadoi">2004</td>
-            <td class="statistice coloanatrei">30.000</td>
-          </tr>
-
-          <tr style="background-color: #cfe0f0;">
-            <td class="statistice coloanaunu">9 mai</td>
-            <td class="statistice coloanadoi">2004</td>
-            <td class="statistice coloanatrei">40.000</td>
-          </tr>
-
-          <tr>
-            <td class="statistice coloanaunu">17 februarie</td>
-            <td class="statistice coloanadoi">2006</td>
-            <td class="statistice coloanatrei">262.521</td>
-          </tr>
-
-          <tr style="background-color: #cfe0f0;">
-            <td class="statistice coloanaunu">5 septembrie</td>
-            <td class="statistice coloanadoi">2018</td>
-            <td class="statistice coloanatrei">851.157</td>
-          </tr>
-
-          <tr>
-            <td class="statistice coloanaunu">29 decembrie</td>
-            <td class="statistice coloanadoi">2026 <sup>(**</sup></td>
-            <td class="statistice coloanatrei">1.143.139</td>
-          </tr>
-
-          <tr>
-            <td colspan="3" class="statistice nota notasus">
-              <small><sup>(*<span style="visibility: hidden;">*</span></sup> dată aproximativă</small>
-            </td>
-          </tr>
-
-          <tr>
-            <td colspan="3" class="statistice nota notajos">
-              <small><sup>(**</sup> la data ultimei actualizări a acestei pagini</small>
-            </td>
-          </tr>
-        </table>
-      </div>
+    <table class="statistice" cellpadding="0" cellspacing="0">
+      <tr>
+        <td class="statistice antet">Dată</td>
+        <td class="statistice antet">Număr de definiții</td>
+      </tr>
+      <tr>
+        <td class="statistice">decembrie 2001 *</td>
+        <td class="statistice numar">40</td>
+      </tr>
+      <tr style="background-color: #cfe0f0;">
+        <td class="statistice">iunie 2003 *</td>
+        <td class="statistice numar">20.000</td>
+      </tr>
+      <tr>
+        <td class="statistice">15 februarie 2004</td>
+        <td class="statistice numar">30.000</td>
+      </tr>
+      <tr style="background-color: #cfe0f0;">
+        <td class="statistice">9 mai 2004</td>
+        <td class="statistice numar">40.000</td>
+      </tr>
+      <tr>
+        <td class="statistice">17 februarie 2006</td>
+        <td class="statistice numar">262.521</td>
+      </tr>
+      <tr style="background-color: #cfe0f0;">
+        <td class="statistice">5 septembrie 2018</td>
+        <td class="statistice numar">851.157</td>
+      </tr>
+      <tr>
+        <td class="statistice">29 decembrie 2026 **</td>
+        <td class="statistice numar">1.143.139</td>
+      </tr>
+      <tr>
+        <td colspan="2" class="statistice nota"><small>* dată aproximativă<br />** la data ultimei actualizări a acestei pagini</small></td>
+      </tr>
+    </table>
 
     <p><a name="ispell"><b>Ispell</b></a> este un corector ortografic interactiv, un utilitar ce funcționează în linia de comandă. Este un program construit după mai vechiul <tt>spell(1)</tt> care a primit denumirea <tt>ispell(1)</tt> pe sistemul de operare ITS. Felul în care operează Ispell de obicei este: <tt>ispell nume-fișier</tt>. Această comandă lansează aplicația, în care fiecare cuvânt din fișierul <tt>nume-fișier</tt> cu o ortografie „discutabilă” este marcat vizibil și sunt sugerate posibile variante corecte.</p>
     <p>Aplicația face sugestiile pe baza unui lexicon. Lexiconul ispell pentru limba română a fost scris de Mihai Budiu. Evoluția acestui lexicon a rămas însă la prima încercare, eforturile fiind concentrate spre Aspell, apoi spre Hunspell. Lexiconul românesc poate fi descărcat de la următoarele adrese: </p>
