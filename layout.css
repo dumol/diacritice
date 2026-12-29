@@ -38,7 +38,9 @@ pre {
     color: black;
     background-color: #f9f9f9;
     font-family: "Andale Mono", "Lucida Console", monospace;
-	font-size: 90%
+	font-size: 90%;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
 }
 
 #perm-links {float: right; width: 260px; margin: 0; margin-top: 8px; margin-right: 5px; padding: 0; text-align: center;}
@@ -77,3 +79,30 @@ pre {
 
 #footer {clear: both; padding: 2px; padding-right: 5px;}
 h5 {margin: 0;}
+
+/* Phones: one column instead of three, and wide content scrolls on its own. */
+@media (max-width: 640px) {
+    body {display: flex; flex-direction: column;}
+    #cool-links, #footer {order: 1;}
+    #perm-links, #main-menu, #cool-links {float: none; width: auto; margin: 0; padding: 5px;}
+    #main-menu li {display: inline-block;}
+    #main-menu a {width: auto; padding: 5px 10px;}
+    #main-menu img {display: none;}
+    #content, #more-content {margin-left: 2%; margin-right: 2%; overflow-wrap: break-word;}
+    #more-content {overflow-x: auto;}
+    #more-content .aranjament {display: block; float: none; width: auto; max-width: 100%; margin: 8px 0;}
+    p {text-align: left;}
+    pre {margin-left: 0; margin-right: 0; padding: 0.7em; font-size: 80%;}
+}
+
+/* Small tablets: on the index page, the right column goes below the text. */
+@media (min-width: 641px) and (max-width: 900px) {
+    .index {display: grid; grid-template-columns: 18% 1fr;}
+    .index h1, .index #perm-links {grid-row: 1; grid-column: 1 / 3;}
+    .index h1 {margin-top: 13px;}
+    .index #perm-links {z-index: 1; justify-self: end; align-self: start; margin-top: 21px;}
+    .index #main-menu {grid-row: 2 / 4; grid-column: 1; width: auto; margin-right: 10px;}
+    .index #content {grid-row: 2; grid-column: 2; margin: 0 2% 0 0;}
+    .index #cool-links {grid-row: 3; grid-column: 2; width: auto; margin: 20px 2% 0 0;}
+    .index #footer {grid-column: 1 / 3;}
+}
