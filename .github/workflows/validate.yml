@@ -23,3 +23,51 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/vnu" vnu-jar@26.12.22
       - name: Validate the pages, images and CSS
         run: tests/validate.py "$RUNNER_TEMP/vnu/node_modules/vnu-jar/build/dist/vnu.jar"
+
+  publish:
+    # Only a merge or push to master reaches the live site, and only after the
+    # checks above have passed.
+    needs: validate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment:
+      name: sourceforge
+      url: https://diacritice.sourceforge.io
+    concurrency: publish
+    steps:
+      - uses: actions/checkout@v7
+      - name: Set up SSH
+        env:
+          SF_SSH_KEY: ${{ secrets.SF_SSH_KEY }}
+          # From https://sourceforge.net/p/forge/documentation/SSH%20Key%20Fingerprints/
+          FINGERPRINT: SHA256:209BDmH3jsRyO9UeGPPgLWPSegKmYCBIya0nR/AWWCY
+        run: |
+          umask 077
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SF_SSH_KEY" > ~/.ssh/sourceforge
+          ssh-keyscan -t ed25519 web.sourceforge.net > ~/.ssh/known_hosts
+          found=$(ssh-keygen -lf ~/.ssh/known_hosts | awk '{print $2}')
+          if [ "$found" != "$FINGERPRINT" ]; then
+            echo "::error::Unexpected host key for web.sourceforge.net: $found"
+            exit 1
+          fi
+      - name: Upload the site
+        env:
+          SF_USER: ${{ secrets.SF_USER }}
+          # Until the variable SF_PUBLISH is set to "yes" in the sourceforge
+          # environment, this only lists what would change or be deleted.
+          SF_PUBLISH: ${{ vars.SF_PUBLISH }}
+        run: |
+          mkdir "$RUNNER_TEMP/site"
+          cp -r ./*.html ./*.css imagini "$RUNNER_TEMP/site/"
+          # Anything on the server that is not in the site directory is deleted.
+          options=(--recursive --checksum --itemize-changes --delete-after)
+          if [ "$SF_PUBLISH" != yes ]; then
+            echo "::notice::Dry run, nothing is uploaded. Set SF_PUBLISH to yes to publish."
+            options+=(--dry-run)
+          fi
+          rsync "${options[@]}" \
+            -e "ssh -i ~/.ssh/sourceforge -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes" \
+            "$RUNNER_TEMP/site/" \
+            "$SF_USER@web.sourceforge.net:/home/project-web/diacritice/htdocs/"
